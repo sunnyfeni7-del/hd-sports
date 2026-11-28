@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-28T18:25:00.438321+00:00",
-  "event_count": 72,
+  "last_updated": "2026-11-28T18:30:00.179741+00:00",
+  "event_count": 82,
   "events": {
     "events": [
       {
@@ -114,84 +114,6 @@
           }
         ],
         "total_channels": 9
-      },
-      {
-        "title": "ILT International League T20",
-        "sport": "Cricket",
-        "sub_category": "Cricket",
-        "status": "Live",
-        "is_hot": false,
-        "slug": "ilt-international-league-t20",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Nov 28, 2026, 08:30:05 PM",
-          "end_time_bst": "Nov 29, 2026, 12:30:21 AM",
-          "raw_start_utc": "2026/11/28 14:30:05 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "ILT T20",
-            "flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
-          },
-          "team_b": {
-            "name": "ILT T20",
-            "flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
-          }
-        },
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-        "channels": [
-          {
-            "channel_name": "WILLOW - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/saegpmsaey/out/v1/4efa6a026d044bc7b8731477db044d85/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/saegpmsaey/out/v1/4efa6a026d044bc7b8731477db044d85/cenc.mpd",
-            "headers": {},
-            "drm_key": "7da4cf4e5d70d08dc105a46fe42944f1:70b38fae5d9baf9b4cedfd568bb442a6"
-          },
-          {
-            "channel_name": "TNT SPORTS - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "headers": {
-              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-            },
-            "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
-          },
-          {
-            "channel_name": "WILLOW - ALT",
-            "stream_type": "DASH",
-            "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/saegpmsaey/out/v1/4efa6a026d044bc7b8731477db044d85/cenc.mpd",
-            "raw_link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/saegpmsaey/out/v1/4efa6a026d044bc7b8731477db044d85/cenc.mpd",
-            "headers": {},
-            "drm_key": "7da4cf4e5d70d08dc105a46fe42944f1:70b38fae5d9baf9b4cedfd568bb442a6"
-          },
-          {
-            "channel_name": "TAMASHA - AQ",
-            "stream_type": "HLS",
-            "url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8",
-            "raw_link": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8",
-            "headers": {},
-            "drm_key": null
-          },
-          {
-            "channel_name": "ZEE ZEST - IN",
-            "stream_type": "DASH",
-            "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
-            "raw_link": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
-            "headers": {},
-            "drm_key": "ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735"
-          },
-          {
-            "channel_name": "UNITE8 SPORTS - IN",
-            "stream_type": "DASH",
-            "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
-            "raw_link": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
-            "headers": {},
-            "drm_key": "d5859726f4804398b37aa6eb9d571a4f:11c43967054ad1765d919f854889912f"
-          }
-        ],
-        "total_channels": 6
       },
       {
         "title": "VfB Stuttgart vs Eintracht Frankfurt",
@@ -1432,6 +1354,84 @@
           }
         ],
         "total_channels": 4
+      },
+      {
+        "title": "ILT International League T20",
+        "sport": "Cricket",
+        "sub_category": "Cricket",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "ilt-international-league-t20",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Nov 29, 2026, 04:00:54 PM",
+          "end_time_bst": "Nov 30, 2026, 12:30:59 AM",
+          "raw_start_utc": "2026/11/29 10:00:54 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "ILT T20",
+            "flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
+          },
+          "team_b": {
+            "name": "ILT T20",
+            "flag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
+          }
+        },
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+        "channels": [
+          {
+            "channel_name": "WILLOW - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/saegpmsaey/out/v1/4efa6a026d044bc7b8731477db044d85/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/saegpmsaey/out/v1/4efa6a026d044bc7b8731477db044d85/cenc.mpd",
+            "headers": {},
+            "drm_key": "7da4cf4e5d70d08dc105a46fe42944f1:70b38fae5d9baf9b4cedfd568bb442a6"
+          },
+          {
+            "channel_name": "TNT SPORTS - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "headers": {
+              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+            },
+            "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+          },
+          {
+            "channel_name": "WILLOW - ALT",
+            "stream_type": "DASH",
+            "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/saegpmsaey/out/v1/4efa6a026d044bc7b8731477db044d85/cenc.mpd",
+            "raw_link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/saegpmsaey/out/v1/4efa6a026d044bc7b8731477db044d85/cenc.mpd",
+            "headers": {},
+            "drm_key": "7da4cf4e5d70d08dc105a46fe42944f1:70b38fae5d9baf9b4cedfd568bb442a6"
+          },
+          {
+            "channel_name": "TAMASHA - AQ",
+            "stream_type": "HLS",
+            "url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8",
+            "raw_link": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8",
+            "headers": {},
+            "drm_key": null
+          },
+          {
+            "channel_name": "ZEE ZEST - IN",
+            "stream_type": "DASH",
+            "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
+            "raw_link": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
+            "headers": {},
+            "drm_key": "ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735"
+          },
+          {
+            "channel_name": "UNITE8 SPORTS - IN",
+            "stream_type": "DASH",
+            "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
+            "raw_link": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
+            "headers": {},
+            "drm_key": "d5859726f4804398b37aa6eb9d571a4f:11c43967054ad1765d919f854889912f"
+          }
+        ],
+        "total_channels": 6
       },
       {
         "title": "Botafogo vs Bahia",
@@ -3020,6 +3020,276 @@
           }
         },
         "logo": "https://img.sofascore.com/api/v1/team/3052/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "Houston Texans vs Baltimore Ravens",
+        "sport": "American football",
+        "sub_category": "American football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "houston-texans-vs-baltimore-ravens",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Nov 30, 2026, 12:00:00 AM",
+          "end_time_bst": "Nov 30, 2026, 03:00:00 AM",
+          "raw_start_utc": "2026/11/29 18:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Houston Texans",
+            "flag": "https://img.sofascore.com/api/v1/team/4324/image"
+          },
+          "team_b": {
+            "name": "Baltimore Ravens",
+            "flag": "https://img.sofascore.com/api/v1/team/4413/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/4324/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "Minnesota Vikings vs Atlanta Falcons",
+        "sport": "American football",
+        "sub_category": "American football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "minnesota-vikings-vs-atlanta-falcons",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Nov 30, 2026, 12:00:00 AM",
+          "end_time_bst": "Nov 30, 2026, 03:00:00 AM",
+          "raw_start_utc": "2026/11/29 18:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Minnesota Vikings",
+            "flag": "https://img.sofascore.com/api/v1/team/4423/image"
+          },
+          "team_b": {
+            "name": "Atlanta Falcons",
+            "flag": "https://img.sofascore.com/api/v1/team/4393/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/4423/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "Cincinnati Bengals vs New Orleans Saints",
+        "sport": "American football",
+        "sub_category": "American football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "cincinnati-bengals-vs-new-orleans-saints",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Nov 30, 2026, 12:00:00 AM",
+          "end_time_bst": "Nov 30, 2026, 03:00:00 AM",
+          "raw_start_utc": "2026/11/29 18:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Cincinnati Bengals",
+            "flag": "https://img.sofascore.com/api/v1/team/4416/image"
+          },
+          "team_b": {
+            "name": "New Orleans Saints",
+            "flag": "https://img.sofascore.com/api/v1/team/4425/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/4416/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "Indianapolis Colts vs New York Giants",
+        "sport": "American football",
+        "sub_category": "American football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "indianapolis-colts-vs-new-york-giants",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Nov 30, 2026, 12:00:00 AM",
+          "end_time_bst": "Nov 30, 2026, 03:00:00 AM",
+          "raw_start_utc": "2026/11/29 18:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Indianapolis Colts",
+            "flag": "https://img.sofascore.com/api/v1/team/4421/image"
+          },
+          "team_b": {
+            "name": "New York Giants",
+            "flag": "https://img.sofascore.com/api/v1/team/4426/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/4421/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "Miami Dolphins vs New York Jets",
+        "sport": "American football",
+        "sub_category": "American football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "miami-dolphins-vs-new-york-jets",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Nov 30, 2026, 12:00:00 AM",
+          "end_time_bst": "Nov 30, 2026, 03:00:00 AM",
+          "raw_start_utc": "2026/11/29 18:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Miami Dolphins",
+            "flag": "https://img.sofascore.com/api/v1/team/4287/image"
+          },
+          "team_b": {
+            "name": "New York Jets",
+            "flag": "https://img.sofascore.com/api/v1/team/4427/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/4287/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "Jacksonville Jaguars vs Tennessee Titans",
+        "sport": "American football",
+        "sub_category": "American football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "jacksonville-jaguars-vs-tennessee-titans",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Nov 30, 2026, 12:00:00 AM",
+          "end_time_bst": "Nov 30, 2026, 03:00:00 AM",
+          "raw_start_utc": "2026/11/29 18:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Jacksonville Jaguars",
+            "flag": "https://img.sofascore.com/api/v1/team/4386/image"
+          },
+          "team_b": {
+            "name": "Tennessee Titans",
+            "flag": "https://img.sofascore.com/api/v1/team/4431/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/4386/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "Los Angeles Chargers vs New England Patriots",
+        "sport": "American football",
+        "sub_category": "American football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "los-angeles-chargers-vs-new-england-patriots",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Nov 30, 2026, 03:05:00 AM",
+          "end_time_bst": "Nov 30, 2026, 06:05:00 AM",
+          "raw_start_utc": "2026/11/29 21:05:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Los Angeles Chargers",
+            "flag": "https://img.sofascore.com/api/v1/team/4429/image"
+          },
+          "team_b": {
+            "name": "New England Patriots",
+            "flag": "https://img.sofascore.com/api/v1/team/4424/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/4429/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "San Francisco 49ers vs Seattle Seahawks",
+        "sport": "American football",
+        "sub_category": "American football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "san-francisco-49ers-vs-seattle-seahawks",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Nov 30, 2026, 03:25:00 AM",
+          "end_time_bst": "Nov 30, 2026, 06:25:00 AM",
+          "raw_start_utc": "2026/11/29 21:25:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "San Francisco 49ers",
+            "flag": "https://img.sofascore.com/api/v1/team/4389/image"
+          },
+          "team_b": {
+            "name": "Seattle Seahawks",
+            "flag": "https://img.sofascore.com/api/v1/team/4430/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/4389/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "Arizona Cardinals vs Washington Commanders",
+        "sport": "American football",
+        "sub_category": "American football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "arizona-cardinals-vs-washington-commanders",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Nov 30, 2026, 03:25:00 AM",
+          "end_time_bst": "Nov 30, 2026, 06:25:00 AM",
+          "raw_start_utc": "2026/11/29 21:25:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Arizona Cardinals",
+            "flag": "https://img.sofascore.com/api/v1/team/4412/image"
+          },
+          "team_b": {
+            "name": "Washington Commanders",
+            "flag": "https://img.sofascore.com/api/v1/team/4432/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/4412/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "Cleveland Browns vs Las Vegas Raiders",
+        "sport": "American football",
+        "sub_category": "American football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "cleveland-browns-vs-las-vegas-raiders",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Nov 30, 2026, 07:20:00 AM",
+          "end_time_bst": "Nov 30, 2026, 10:20:00 AM",
+          "raw_start_utc": "2026/11/30 01:20:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Cleveland Browns",
+            "flag": "https://img.sofascore.com/api/v1/team/4417/image"
+          },
+          "team_b": {
+            "name": "Las Vegas Raiders",
+            "flag": "https://img.sofascore.com/api/v1/team/4390/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/4417/image",
         "channels": [],
         "total_channels": 0
       }
