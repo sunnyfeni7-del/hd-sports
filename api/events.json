@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-28T17:19:39.334283+00:00",
-  "event_count": 36,
+  "last_updated": "2026-11-28T17:34:49.670666+00:00",
+  "event_count": 32,
   "events": {
     "events": [
       {
@@ -107,6 +107,22 @@
         "logo": "https://img.sofascore.com/api/v1/team/2677/image",
         "channels": [
           {
+            "channel_name": "SKY BUNDESLIGA - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/voytp3p31f/out/v1/0865f52bcc8243f48d25d5f1e7b5fd37/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/voytp3p31f/out/v1/0865f52bcc8243f48d25d5f1e7b5fd37/cenc.mpd",
+            "headers": {},
+            "drm_key": "28c270de72ed2ffab8b477c2f3d35c61:dfe35a85f9ba6326a2f9f8514bac99b8"
+          },
+          {
+            "channel_name": "PEACOCK ES - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8lrksiilbb/out/v1/8461cf574b4647dcb7944109f1064495/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8lrksiilbb/out/v1/8461cf574b4647dcb7944109f1064495/cenc.mpd",
+            "headers": {},
+            "drm_key": "086e9f0657cc57a1730f96ce68e49c88:a8bf90b6743586bf8f6c3d0fb39de42a"
+          },
+          {
             "channel_name": "CRICFy LIVE ",
             "stream_type": "HLS",
             "url": "https://chatgpt.hereisman.net/playlist/61270/load-playlist-multi?",
@@ -114,6 +130,14 @@
             "headers": {
               "Referer": "https://gooz.aapmains.net"
             },
+            "drm_key": null
+          },
+          {
+            "channel_name": "HD SERVER ",
+            "stream_type": "HLS",
+            "url": "https://www.rtmpcdn.com/live/39ffee4f-8788-4d4d-8b25-0f93654418bc.m3u8",
+            "raw_link": "https://www.rtmpcdn.com/live/39ffee4f-8788-4d4d-8b25-0f93654418bc.m3u8",
+            "headers": {},
             "drm_key": null
           },
           {
@@ -129,7 +153,7 @@
             "drm_key": null
           }
         ],
-        "total_channels": 2
+        "total_channels": 5
       },
       {
         "title": "Ipswich Town vs Aston Villa",
@@ -157,6 +181,14 @@
         "logo": "https://img.sofascore.com/api/v1/team/32/image",
         "channels": [
           {
+            "channel_name": "FUBO SPORTS - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jn2ofkx3at/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jn2ofkx3at/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd",
+            "headers": {},
+            "drm_key": "ea52c5a01f5735dc8b82f6b6acae8583:73a08638449831101e9f36e009a33615"
+          },
+          {
             "channel_name": "USA NETWORK HD",
             "stream_type": "HLS",
             "url": "https://chatgpt.hereisman.net/playlist/61269/load-playlist-multi?",
@@ -164,6 +196,14 @@
             "headers": {
               "Referer": "https://gooz.aapmains.net"
             },
+            "drm_key": null
+          },
+          {
+            "channel_name": "HD SERVER ",
+            "stream_type": "HLS",
+            "url": "https://www.rtmpcdn.com/live/5a9cda05-3611-4759-b0d1-70ccde703dc3.m3u8",
+            "raw_link": "https://www.rtmpcdn.com/live/5a9cda05-3611-4759-b0d1-70ccde703dc3.m3u8",
+            "headers": {},
             "drm_key": null
           },
           {
@@ -179,7 +219,7 @@
             "drm_key": null
           }
         ],
-        "total_channels": 2
+        "total_channels": 4
       },
       {
         "title": "Torino vs Lazio",
@@ -297,6 +337,14 @@
         "logo": "https://img.sofascore.com/api/v1/team/2846/image",
         "channels": [
           {
+            "channel_name": "DAZN SPORTS - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fj6jbnbap5/out/v1/50e273cb673144cead55dc926a6a1626/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fj6jbnbap5/out/v1/50e273cb673144cead55dc926a6a1626/cenc.mpd",
+            "headers": {},
+            "drm_key": "2c7b5426bb1b2d35b84d652350fb9657:d66f5bf62b19bb7d3a3cb2eda943283c"
+          },
+          {
             "channel_name": "PREMIER SPORTS - AQ",
             "stream_type": "DASH",
             "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
@@ -335,7 +383,7 @@
             "drm_key": null
           }
         ],
-        "total_channels": 4
+        "total_channels": 5
       },
       {
         "title": "Angers vs RC Lens",
@@ -431,6 +479,14 @@
         "logo": "https://img.sofascore.com/api/v1/team/34469/image",
         "channels": [
           {
+            "channel_name": "DAZN SPORTS - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nu9lmcfehr/out/v1/a64019ce0dec406a8cb5887d9cf4c656/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nu9lmcfehr/out/v1/a64019ce0dec406a8cb5887d9cf4c656/cenc.mpd",
+            "headers": {},
+            "drm_key": "fa97cd41f480c64d263549038b855fd2:bd9ab8735a2ac117c4f77d9862510d8c"
+          },
+          {
             "channel_name": "LOW SERVER ",
             "stream_type": "HLS",
             "url": "http://193.47.62.50/hls/FVFVFVAAAA.m3u8",
@@ -443,38 +499,48 @@
             "drm_key": null
           }
         ],
-        "total_channels": 1
+        "total_channels": 2
       },
       {
-        "title": "Excelsior vs SC Telstar",
+        "title": "PSV Eindhoven vs Go Ahead Eagles",
         "sport": "Football",
         "sub_category": "Football",
         "status": "Live",
         "is_hot": false,
-        "slug": "excelsior-vs-sc-telstar",
+        "slug": "psv-eindhoven-vs-go-ahead-eagles",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Nov 28, 2026, 09:30:00 PM",
-          "end_time_bst": "Nov 28, 2026, 11:50:00 PM",
-          "raw_start_utc": "2026/11/28 15:30:00 +0000"
+          "start_time_bst": "Nov 28, 2026, 11:45:00 PM",
+          "end_time_bst": "Nov 29, 2026, 02:05:00 AM",
+          "raw_start_utc": "2026/11/28 17:45:00 +0000"
         },
         "teams": {
           "team_a": {
-            "name": "Excelsior",
-            "flag": "https://img.sofascore.com/api/v1/team/2967/image"
+            "name": "PSV Eindhoven",
+            "flag": "https://img.sofascore.com/api/v1/team/2952/image"
           },
           "team_b": {
-            "name": "SC Telstar",
-            "flag": "https://img.sofascore.com/api/v1/team/2972/image"
+            "name": "Go Ahead Eagles",
+            "flag": "https://img.sofascore.com/api/v1/team/2979/image"
           }
         },
-        "logo": "https://img.sofascore.com/api/v1/team/2967/image",
+        "logo": "https://img.sofascore.com/api/v1/team/2952/image",
         "channels": [
+          {
+            "channel_name": "SportDigital Fussball",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?",
+            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "headers": {
+              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+            },
+            "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+          },
           {
             "channel_name": "LOW SERVER ",
             "stream_type": "HLS",
-            "url": "http://193.47.62.41/hls/KKKKAAAAQQQ.m3u8",
-            "raw_link": "http://193.47.62.41/hls/KKKKAAAAQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "url": "http://193.47.62.41/hls/HTTTTA.m3u8",
+            "raw_link": "http://193.47.62.41/hls/HTTTTA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "http://www.fawanews.sc/",
@@ -483,87 +549,7 @@
             "drm_key": null
           }
         ],
-        "total_channels": 1
-      },
-      {
-        "title": "FC Arouca vs Rio Ave",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Live",
-        "is_hot": false,
-        "slug": "fc-arouca-vs-rio-ave",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Nov 28, 2026, 09:30:00 PM",
-          "end_time_bst": "Nov 28, 2026, 11:50:00 PM",
-          "raw_start_utc": "2026/11/28 15:30:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "FC Arouca",
-            "flag": "https://img.sofascore.com/api/v1/team/25777/image"
-          },
-          "team_b": {
-            "name": "Rio Ave",
-            "flag": "https://img.sofascore.com/api/v1/team/3036/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/25777/image",
-        "channels": [
-          {
-            "channel_name": "LOW SERVER ",
-            "stream_type": "HLS",
-            "url": "http://193.47.62.41/hls/KKKKAAA.m3u8",
-            "raw_link": "http://193.47.62.41/hls/KKKKAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-              "Referer": "http://www.fawanews.sc/",
-              "Origin": "http://www.fawanews.sc"
-            },
-            "drm_key": null
-          }
-        ],
-        "total_channels": 1
-      },
-      {
-        "title": "Moreirense vs Santa Clara",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Live",
-        "is_hot": false,
-        "slug": "moreirense-vs-santa-clara",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Nov 28, 2026, 09:30:00 PM",
-          "end_time_bst": "Nov 28, 2026, 11:50:00 PM",
-          "raw_start_utc": "2026/11/28 15:30:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Moreirense",
-            "flag": "https://img.sofascore.com/api/v1/team/3014/image"
-          },
-          "team_b": {
-            "name": "Santa Clara",
-            "flag": "https://img.sofascore.com/api/v1/team/3011/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/3014/image",
-        "channels": [
-          {
-            "channel_name": "LOW SERVER ",
-            "stream_type": "HLS",
-            "url": "http://193.47.62.41/hls/KKKKAAAA.m3u8",
-            "raw_link": "http://193.47.62.41/hls/KKKKAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-              "Referer": "http://www.fawanews.sc/",
-              "Origin": "http://www.fawanews.sc"
-            },
-            "drm_key": null
-          }
-        ],
-        "total_channels": 1
+        "total_channels": 2
       },
       {
         "title": "Eibar vs Burgos Club de Futbol",
@@ -1844,56 +1830,6 @@
         "total_channels": 0
       },
       {
-        "title": "PSV Eindhoven vs Go Ahead Eagles",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "psv-eindhoven-vs-go-ahead-eagles",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Nov 28, 2026, 11:45:00 PM",
-          "end_time_bst": "Nov 29, 2026, 02:05:00 AM",
-          "raw_start_utc": "2026/11/28 17:45:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "PSV Eindhoven",
-            "flag": "https://img.sofascore.com/api/v1/team/2952/image"
-          },
-          "team_b": {
-            "name": "Go Ahead Eagles",
-            "flag": "https://img.sofascore.com/api/v1/team/2979/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/2952/image",
-        "channels": [
-          {
-            "channel_name": "SportDigital Fussball",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?",
-            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "headers": {
-              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-            },
-            "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-          },
-          {
-            "channel_name": "LOW SERVER ",
-            "stream_type": "HLS",
-            "url": "http://193.47.62.41/hls/HTTTTA.m3u8",
-            "raw_link": "http://193.47.62.41/hls/HTTTTA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-              "Referer": "http://www.fawanews.sc/",
-              "Origin": "http://www.fawanews.sc"
-            },
-            "drm_key": null
-          }
-        ],
-        "total_channels": 2
-      },
-      {
         "title": "SC Cambuur vs Sparta Rotterdam",
         "sport": "Football",
         "sub_category": "Football",
@@ -1917,33 +1853,6 @@
           }
         },
         "logo": "https://img.sofascore.com/api/v1/team/2970/image",
-        "channels": [],
-        "total_channels": 0
-      },
-      {
-        "title": "Academico Viseu FC vs FC Alverca",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "academico-viseu-fc-vs-fc-alverca",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Nov 29, 2026, 12:00:00 AM",
-          "end_time_bst": "Nov 29, 2026, 02:20:00 AM",
-          "raw_start_utc": "2026/11/28 18:00:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Académico Viseu FC",
-            "flag": "https://img.sofascore.com/api/v1/team/3022/image"
-          },
-          "team_b": {
-            "name": "FC Alverca",
-            "flag": "https://img.sofascore.com/api/v1/team/190328/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/3022/image",
         "channels": [],
         "total_channels": 0
       },
