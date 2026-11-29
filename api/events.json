@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-29T18:07:01.876690+00:00",
-  "event_count": 39,
+  "last_updated": "2026-11-29T18:12:06.550764+00:00",
+  "event_count": 54,
   "events": {
     "events": [
       {
@@ -208,106 +208,6 @@
           }
         ],
         "total_channels": 7
-      },
-      {
-        "title": "Asia Cup 2",
-        "sport": "Cricket",
-        "sub_category": "Cricket",
-        "status": "Live",
-        "is_hot": false,
-        "slug": "asia-cup-2",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Nov 29, 2026, 04:00:33 PM",
-          "end_time_bst": "Nov 29, 2026, 11:59:38 PM",
-          "raw_start_utc": "2026/11/29 10:00:33 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Pakistan A",
-            "flag": "https://img.sofascore.com/api/v1/team/187754/image"
-          },
-          "team_b": {
-            "name": "Sri Lanka A",
-            "flag": "https://img.sofascore.com/api/v1/team/187756/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/187754/image",
-        "channels": [
-          {
-            "channel_name": "WILLOW - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3uxhuzodcn/out/v1/8f53b7480cd745f7ac57af55fe7d9e3a/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3uxhuzodcn/out/v1/8f53b7480cd745f7ac57af55fe7d9e3a/cenc.mpd",
-            "headers": {},
-            "drm_key": "cbcc2465ade5919a6cbefaf47da4007f:1ca03cfc98b6f57369be83fa93a47906"
-          },
-          {
-            "channel_name": "PRIME VIDEO - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ovkadj973b/out/v1/76cef486047b4ff8a3320103c3915de9/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ovkadj973b/out/v1/76cef486047b4ff8a3320103c3915de9/cenc.mpd",
-            "headers": {},
-            "drm_key": "da2563c4ea4756ab2a5bf7b5597b6278:e2ca2eef1d99b032edf2353434752bab"
-          },
-          {
-            "channel_name": "WILLOW - ALT",
-            "stream_type": "DASH",
-            "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/3uxhuzodcn/out/v1/8f53b7480cd745f7ac57af55fe7d9e3a/cenc.mpd",
-            "raw_link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/3uxhuzodcn/out/v1/8f53b7480cd745f7ac57af55fe7d9e3a/cenc.mpd",
-            "headers": {},
-            "drm_key": "cbcc2465ade5919a6cbefaf47da4007f:1ca03cfc98b6f57369be83fa93a47906"
-          },
-          {
-            "channel_name": "PTV SPORTS HD",
-            "stream_type": "HLS",
-            "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-            "raw_link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-            "headers": {},
-            "drm_key": null
-          },
-          {
-            "channel_name": "SonyLiv - ENG",
-            "stream_type": "HLS",
-            "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583",
-            "raw_link": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583",
-            "headers": {},
-            "drm_key": null
-          },
-          {
-            "channel_name": "SonyLiv - HIN",
-            "stream_type": "HLS",
-            "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583",
-            "raw_link": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583",
-            "headers": {},
-            "drm_key": null
-          },
-          {
-            "channel_name": "SonyLiv - TAM",
-            "stream_type": "HLS",
-            "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583",
-            "raw_link": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583",
-            "headers": {},
-            "drm_key": null
-          },
-          {
-            "channel_name": "SonyLiv - TEL",
-            "stream_type": "HLS",
-            "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583",
-            "raw_link": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583",
-            "headers": {},
-            "drm_key": null
-          },
-          {
-            "channel_name": "SonyLiv - KAN",
-            "stream_type": "HLS",
-            "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583",
-            "raw_link": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583",
-            "headers": {},
-            "drm_key": null
-          }
-        ],
-        "total_channels": 9
       },
       {
         "title": "ILT International League T20",
@@ -2627,6 +2527,438 @@
           }
         ],
         "total_channels": 3
+      },
+      {
+        "title": "Lecce vs Atalanta",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "lecce-vs-atalanta",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Nov 30, 2026, 11:30:00 PM",
+          "end_time_bst": "Dec 01, 2026, 01:50:00 AM",
+          "raw_start_utc": "2026/11/30 17:30:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Lecce",
+            "flag": "https://img.sofascore.com/api/v1/team/2689/image"
+          },
+          "team_b": {
+            "name": "Atalanta",
+            "flag": "https://img.sofascore.com/api/v1/team/2686/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/2689/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "Cagliari vs AC Milan",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "cagliari-vs-ac-milan",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 01, 2026, 01:45:00 AM",
+          "end_time_bst": "Dec 01, 2026, 04:05:00 AM",
+          "raw_start_utc": "2026/11/30 19:45:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Cagliari",
+            "flag": "https://img.sofascore.com/api/v1/team/2719/image"
+          },
+          "team_b": {
+            "name": "AC Milan",
+            "flag": "https://img.sofascore.com/api/v1/team/2692/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/2719/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "Espanyol vs Getafe",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "espanyol-vs-getafe",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 01, 2026, 02:00:00 AM",
+          "end_time_bst": "Dec 01, 2026, 04:20:00 AM",
+          "raw_start_utc": "2026/11/30 20:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Espanyol",
+            "flag": "https://img.sofascore.com/api/v1/team/2814/image"
+          },
+          "team_b": {
+            "name": "Getafe",
+            "flag": "https://img.sofascore.com/api/v1/team/2859/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/2814/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "Casa Pia vs Sporting Braga",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "casa-pia-vs-sporting-braga",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 01, 2026, 02:15:00 AM",
+          "end_time_bst": "Dec 01, 2026, 04:35:00 AM",
+          "raw_start_utc": "2026/11/30 20:15:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Casa Pia",
+            "flag": "https://img.sofascore.com/api/v1/team/36365/image"
+          },
+          "team_b": {
+            "name": "Sporting Braga",
+            "flag": "https://img.sofascore.com/api/v1/team/2999/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/36365/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "Benfica vs Famalicao",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "benfica-vs-famalicao",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 01, 2026, 02:15:00 AM",
+          "end_time_bst": "Dec 01, 2026, 04:35:00 AM",
+          "raw_start_utc": "2026/11/30 20:15:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Benfica",
+            "flag": "https://img.sofascore.com/api/v1/team/3006/image"
+          },
+          "team_b": {
+            "name": "Famalicão",
+            "flag": "https://img.sofascore.com/api/v1/team/49531/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/3006/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "Real Oviedo vs Celta Fortuna",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "real-oviedo-vs-celta-fortuna",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 01, 2026, 01:30:00 AM",
+          "end_time_bst": "Dec 01, 2026, 03:50:00 AM",
+          "raw_start_utc": "2026/11/30 19:30:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Real Oviedo",
+            "flag": "https://img.sofascore.com/api/v1/team/2851/image"
+          },
+          "team_b": {
+            "name": "Celta Fortuna",
+            "flag": "https://img.sofascore.com/api/v1/team/24336/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/2851/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "Goztepe vs Trabzonspor",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "goztepe-vs-trabzonspor",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Nov 30, 2026, 10:00:00 PM",
+          "end_time_bst": "Dec 01, 2026, 12:20:00 AM",
+          "raw_start_utc": "2026/11/30 16:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Göztepe",
+            "flag": "https://img.sofascore.com/api/v1/team/3054/image"
+          },
+          "team_b": {
+            "name": "Trabzonspor",
+            "flag": "https://img.sofascore.com/api/v1/team/3051/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/3054/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "Besiktas JK vs Galatasaray",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "besiktas-jk-vs-galatasaray",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 01, 2026, 12:00:00 AM",
+          "end_time_bst": "Dec 01, 2026, 02:20:00 AM",
+          "raw_start_utc": "2026/11/30 18:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Beşiktaş JK",
+            "flag": "https://img.sofascore.com/api/v1/team/3050/image"
+          },
+          "team_b": {
+            "name": "Galatasaray",
+            "flag": "https://img.sofascore.com/api/v1/team/3061/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/3050/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "Croatia U17 vs Uruguay U17",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "croatia-u17-vs-uruguay-u17",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Nov 30, 2026, 06:30:00 PM",
+          "end_time_bst": "Nov 30, 2026, 08:50:00 PM",
+          "raw_start_utc": "2026/11/30 12:30:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Croatia U17",
+            "flag": "https://img.sofascore.com/api/v1/team/22594/image"
+          },
+          "team_b": {
+            "name": "Uruguay U17",
+            "flag": "https://img.sofascore.com/api/v1/team/37322/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/22594/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "Italy U17 vs Tajikistan U17",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "italy-u17-vs-tajikistan-u17",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Nov 30, 2026, 06:30:00 PM",
+          "end_time_bst": "Nov 30, 2026, 08:50:00 PM",
+          "raw_start_utc": "2026/11/30 12:30:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Italy U17",
+            "flag": "https://img.sofascore.com/api/v1/team/22616/image"
+          },
+          "team_b": {
+            "name": "Tajikistan U17",
+            "flag": "https://img.sofascore.com/api/v1/team/229664/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/22616/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "Brazil U17 vs Mozambique U17",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "brazil-u17-vs-mozambique-u17",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Nov 30, 2026, 07:00:00 PM",
+          "end_time_bst": "Nov 30, 2026, 09:20:00 PM",
+          "raw_start_utc": "2026/11/30 13:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Brazil U17",
+            "flag": "https://img.sofascore.com/api/v1/team/22586/image"
+          },
+          "team_b": {
+            "name": "Mozambique U17",
+            "flag": "https://img.sofascore.com/api/v1/team/1126751/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/22586/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "Belgium U17 vs Saudi Arabia U17",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "belgium-u17-vs-saudi-arabia-u17",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Nov 30, 2026, 07:30:00 PM",
+          "end_time_bst": "Nov 30, 2026, 09:50:00 PM",
+          "raw_start_utc": "2026/11/30 13:30:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Belgium U17",
+            "flag": "https://img.sofascore.com/api/v1/team/22583/image"
+          },
+          "team_b": {
+            "name": "Saudi Arabia U17",
+            "flag": "https://img.sofascore.com/api/v1/team/468403/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/22583/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "Ireland U17 vs Cote dIvoire U17",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "ireland-u17-vs-cote-divoire-u17",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Nov 30, 2026, 08:30:00 PM",
+          "end_time_bst": "Nov 30, 2026, 10:50:00 PM",
+          "raw_start_utc": "2026/11/30 14:30:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Ireland U17",
+            "flag": "https://img.sofascore.com/api/v1/team/22476/image"
+          },
+          "team_b": {
+            "name": "Côte d'Ivoire U17",
+            "flag": "https://img.sofascore.com/api/v1/team/48857/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/22476/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "Spain U17 vs Uzbekistan U17",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "spain-u17-vs-uzbekistan-u17",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Nov 30, 2026, 09:30:00 PM",
+          "end_time_bst": "Nov 30, 2026, 11:50:00 PM",
+          "raw_start_utc": "2026/11/30 15:30:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Spain U17",
+            "flag": "https://img.sofascore.com/api/v1/team/22479/image"
+          },
+          "team_b": {
+            "name": "Uzbekistan U17",
+            "flag": "https://img.sofascore.com/api/v1/team/22662/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/22479/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "Mexico U17 vs Argentina U17",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "mexico-u17-vs-argentina-u17",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Nov 30, 2026, 09:00:00 PM",
+          "end_time_bst": "Nov 30, 2026, 11:20:00 PM",
+          "raw_start_utc": "2026/11/30 15:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Mexico U17",
+            "flag": "https://img.sofascore.com/api/v1/team/22629/image"
+          },
+          "team_b": {
+            "name": "Argentina U17",
+            "flag": "https://img.sofascore.com/api/v1/team/22576/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/22629/image",
+        "channels": [],
+        "total_channels": 0
+      },
+      {
+        "title": "Chile U17 vs Morocco U17",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Upcoming",
+        "is_hot": false,
+        "slug": "chile-u17-vs-morocco-u17",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Nov 30, 2026, 09:30:00 PM",
+          "end_time_bst": "Nov 30, 2026, 11:50:00 PM",
+          "raw_start_utc": "2026/11/30 15:30:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Chile U17",
+            "flag": "https://img.sofascore.com/api/v1/team/48830/image"
+          },
+          "team_b": {
+            "name": "Morocco U17",
+            "flag": "https://img.sofascore.com/api/v1/team/48862/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/48830/image",
+        "channels": [],
+        "total_channels": 0
       }
     ]
   }
