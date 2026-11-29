@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-29T21:53:05.989685+00:00",
-  "event_count": 36,
+  "last_updated": "2026-11-29T22:18:19.885770+00:00",
+  "event_count": 34,
   "events": {
     "events": [
       {
@@ -280,62 +280,40 @@
         "total_channels": 1
       },
       {
-        "title": "Real Sociedad vs Sevilla",
+        "title": "Atletico Mineiro vs Vasco da Gama",
         "sport": "Football",
         "sub_category": "Football",
         "status": "Live",
         "is_hot": false,
-        "slug": "real-sociedad-vs-sevilla",
+        "slug": "atletico-mineiro-vs-vasco-da-gama",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Nov 30, 2026, 02:00:00 AM",
-          "end_time_bst": "Nov 30, 2026, 04:20:00 AM",
-          "raw_start_utc": "2026/11/29 20:00:00 +0000"
+          "start_time_bst": "Nov 30, 2026, 04:30:00 AM",
+          "end_time_bst": "Nov 30, 2026, 06:50:00 AM",
+          "raw_start_utc": "2026/11/29 22:30:00 +0000"
         },
         "teams": {
           "team_a": {
-            "name": "Real Sociedad",
-            "flag": "https://img.sofascore.com/api/v1/team/2824/image"
+            "name": "Atlético Mineiro",
+            "flag": "https://img.sofascore.com/api/v1/team/1977/image"
           },
           "team_b": {
-            "name": "Sevilla",
-            "flag": "https://img.sofascore.com/api/v1/team/2833/image"
+            "name": "Vasco da Gama",
+            "flag": "https://img.sofascore.com/api/v1/team/1974/image"
           }
         },
-        "logo": "https://img.sofascore.com/api/v1/team/2824/image",
+        "logo": "https://img.sofascore.com/api/v1/team/1977/image",
         "channels": [
           {
-            "channel_name": "PREMIER SPORTS - AQ",
+            "channel_name": "CRICFy LIVE",
             "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "headers": {
-              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-            },
-            "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
-          },
-          {
-            "channel_name": "beIN ENGLISH - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd?",
-            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "headers": {
-              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-            },
-            "drm_key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
-          },
-          {
-            "channel_name": "FANCODE - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "headers": {
-              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-            },
-            "drm_key": "82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca"
+            "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oy6rp0jwmf/out/v1/580ecf12bad24979baf8dd993dce053e/cenc.mpd",
+            "raw_link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oy6rp0jwmf/out/v1/580ecf12bad24979baf8dd993dce053e/cenc.mpd",
+            "headers": {},
+            "drm_key": "9dc40460c93087aea84d6315f08ecb64:f69c8d4624fddff4ca89bd0b31bdc4a7"
           }
         ],
-        "total_channels": 3
+        "total_channels": 1
       },
       {
         "title": "FC Porto vs Sporting CP",
@@ -404,42 +382,6 @@
           }
         ],
         "total_channels": 4
-      },
-      {
-        "title": "Almeria vs Sporting Gijon",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Live",
-        "is_hot": false,
-        "slug": "almeria-vs-sporting-gijon",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Nov 30, 2026, 02:00:00 AM",
-          "end_time_bst": "Nov 30, 2026, 04:20:00 AM",
-          "raw_start_utc": "2026/11/29 20:00:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Almería",
-            "flag": "https://img.sofascore.com/api/v1/team/2858/image"
-          },
-          "team_b": {
-            "name": "Sporting Gijón",
-            "flag": "https://img.sofascore.com/api/v1/team/2852/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/2858/image",
-        "channels": [
-          {
-            "channel_name": "CRICFy LIVE",
-            "stream_type": "DASH",
-            "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-            "raw_link": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-            "headers": {},
-            "drm_key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
-          }
-        ],
-        "total_channels": 1
       },
       {
         "title": "Los Angeles Chargers vs New England Patriots",
@@ -1198,42 +1140,6 @@
           }
         ],
         "total_channels": 6
-      },
-      {
-        "title": "Atletico Mineiro vs Vasco da Gama",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "atletico-mineiro-vs-vasco-da-gama",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Nov 30, 2026, 04:30:00 AM",
-          "end_time_bst": "Nov 30, 2026, 06:50:00 AM",
-          "raw_start_utc": "2026/11/29 22:30:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Atlético Mineiro",
-            "flag": "https://img.sofascore.com/api/v1/team/1977/image"
-          },
-          "team_b": {
-            "name": "Vasco da Gama",
-            "flag": "https://img.sofascore.com/api/v1/team/1974/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/1977/image",
-        "channels": [
-          {
-            "channel_name": "CRICFy LIVE",
-            "stream_type": "DASH",
-            "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oy6rp0jwmf/out/v1/580ecf12bad24979baf8dd993dce053e/cenc.mpd",
-            "raw_link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oy6rp0jwmf/out/v1/580ecf12bad24979baf8dd993dce053e/cenc.mpd",
-            "headers": {},
-            "drm_key": "9dc40460c93087aea84d6315f08ecb64:f69c8d4624fddff4ca89bd0b31bdc4a7"
-          }
-        ],
-        "total_channels": 1
       },
       {
         "title": "San Francisco 49ers vs Seattle Seahawks",
