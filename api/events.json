@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-29T14:15:59.623978+00:00",
-  "event_count": 59,
+  "last_updated": "2026-11-29T14:36:01.538919+00:00",
+  "event_count": 56,
   "events": {
     "events": [
       {
@@ -231,6 +231,16 @@
             "drm_key": "28e9ba662d3bd7186890bd87e9645d6c:d578f8b8b305687ec77544a7a7081df5"
           },
           {
+            "channel_name": "TNT SPORTS - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "headers": {
+              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+            },
+            "drm_key": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408"
+          },
+          {
             "channel_name": "WILLOW - ALT",
             "stream_type": "DASH",
             "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xglb5v11g7/out/v1/4cb44758b0d9416687220af679b0f6b8/cenc.mpd",
@@ -263,7 +273,55 @@
             "drm_key": "d5859726f4804398b37aa6eb9d571a4f:11c43967054ad1765d919f854889912f"
           }
         ],
-        "total_channels": 5
+        "total_channels": 6
+      },
+      {
+        "title": "SC Freiburg vs RB Leipzig",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Live",
+        "is_hot": false,
+        "slug": "sc-freiburg-vs-rb-leipzig",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Nov 29, 2026, 08:30:00 PM",
+          "end_time_bst": "Nov 29, 2026, 10:50:00 PM",
+          "raw_start_utc": "2026/11/29 14:30:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "SC Freiburg",
+            "flag": "https://img.sofascore.com/api/v1/team/2538/image"
+          },
+          "team_b": {
+            "name": "RB Leipzig",
+            "flag": "https://img.sofascore.com/api/v1/team/36360/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/2538/image",
+        "channels": [
+          {
+            "channel_name": "DAZN SPORTS - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hehbiwrk56/out/v1/60dfc27f9d4c413688b2cc38dc1cc846/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hehbiwrk56/out/v1/60dfc27f9d4c413688b2cc38dc1cc846/cenc.mpd",
+            "headers": {},
+            "drm_key": "cec3acb68096bad7c369651fe5e17f3b:76bbd572d790288e82649e33b0b1ab75"
+          },
+          {
+            "channel_name": "LOW SERVER",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.41/hls/A444AAA.m3u8",
+            "raw_link": "http://193.47.62.41/hls/A444AAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
+          }
+        ],
+        "total_channels": 2
       },
       {
         "title": "Brighton Hove Albion vs Newcastle United",
@@ -802,150 +860,6 @@
           }
         ],
         "total_channels": 5
-      },
-      {
-        "title": "Eintracht Braunschweig vs VfL Wolfsburg",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Live",
-        "is_hot": false,
-        "slug": "eintracht-braunschweig-vs-vfl-wolfsburg",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Nov 29, 2026, 06:30:00 PM",
-          "end_time_bst": "Nov 29, 2026, 08:50:00 PM",
-          "raw_start_utc": "2026/11/29 12:30:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Eintracht Braunschweig",
-            "flag": "https://img.sofascore.com/api/v1/team/2557/image"
-          },
-          "team_b": {
-            "name": "VfL Wolfsburg",
-            "flag": "https://img.sofascore.com/api/v1/team/2524/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/2557/image",
-        "channels": [
-          {
-            "channel_name": "SKY BUNDESLIGA - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3rm596wqdw/out/v1/9ba0ea722ef141b782c21d021ba45786/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3rm596wqdw/out/v1/9ba0ea722ef141b782c21d021ba45786/cenc.mpd",
-            "headers": {},
-            "drm_key": "42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e"
-          },
-          {
-            "channel_name": "LOW SERVER ",
-            "stream_type": "HLS",
-            "url": "http://193.47.62.41/hls/7IIIAAAAQQQ.m3u8",
-            "raw_link": "http://193.47.62.41/hls/7IIIAAAAQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-              "Referer": "http://www.fawanews.sc/",
-              "Origin": "http://www.fawanews.sc"
-            },
-            "drm_key": null
-          }
-        ],
-        "total_channels": 2
-      },
-      {
-        "title": "SpVgg Greuther Furth vs Arminia Bielefeld",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Live",
-        "is_hot": false,
-        "slug": "spvgg-greuther-furth-vs-arminia-bielefeld",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Nov 29, 2026, 06:30:00 PM",
-          "end_time_bst": "Nov 29, 2026, 08:50:00 PM",
-          "raw_start_utc": "2026/11/29 12:30:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "SpVgg Greuther Fürth",
-            "flag": "https://img.sofascore.com/api/v1/team/2551/image"
-          },
-          "team_b": {
-            "name": "Arminia Bielefeld",
-            "flag": "https://img.sofascore.com/api/v1/team/2540/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/2551/image",
-        "channels": [
-          {
-            "channel_name": "SKY BUNDESLIGA - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1/84544ed7c3b04cf08fe395708cfcedc6/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1/84544ed7c3b04cf08fe395708cfcedc6/cenc.mpd",
-            "headers": {},
-            "drm_key": "f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f"
-          },
-          {
-            "channel_name": "LOW SERVER ",
-            "stream_type": "HLS",
-            "url": "http://193.47.62.41/hls/RR111AAAAQ.m3u8",
-            "raw_link": "http://193.47.62.41/hls/RR111AAAAQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-              "Referer": "http://www.fawanews.sc/",
-              "Origin": "http://www.fawanews.sc"
-            },
-            "drm_key": null
-          }
-        ],
-        "total_channels": 2
-      },
-      {
-        "title": "1. FC Magdeburg vs Energie Cottbus",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Live",
-        "is_hot": false,
-        "slug": "1-fc-magdeburg-vs-energie-cottbus",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Nov 29, 2026, 06:30:00 PM",
-          "end_time_bst": "Nov 29, 2026, 08:50:00 PM",
-          "raw_start_utc": "2026/11/29 12:30:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "1. FC Magdeburg",
-            "flag": "https://img.sofascore.com/api/v1/team/2591/image"
-          },
-          "team_b": {
-            "name": "Energie Cottbus",
-            "flag": "https://img.sofascore.com/api/v1/team/2532/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/2591/image",
-        "channels": [
-          {
-            "channel_name": "SKY BUNDESLIGA - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrejffyflm/out/v1/ad9a8d717bfc45d095f23a92925d7b1f/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrejffyflm/out/v1/ad9a8d717bfc45d095f23a92925d7b1f/cenc.mpd",
-            "headers": {},
-            "drm_key": "5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966"
-          },
-          {
-            "channel_name": "LOW SERVER ",
-            "stream_type": "HLS",
-            "url": "http://193.47.62.41/hls/RR111AAAAQQ.m3u8",
-            "raw_link": "http://193.47.62.41/hls/RR111AAAAQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-              "Referer": "http://www.fawanews.sc/",
-              "Origin": "http://www.fawanews.sc"
-            },
-            "drm_key": null
-          }
-        ],
-        "total_channels": 2
       },
       {
         "title": "Feyenoord vs AFC Ajax",
@@ -1826,33 +1740,6 @@
           }
         ],
         "total_channels": 10
-      },
-      {
-        "title": "SC Freiburg vs RB Leipzig",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "sc-freiburg-vs-rb-leipzig",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Nov 29, 2026, 08:30:00 PM",
-          "end_time_bst": "Nov 29, 2026, 10:50:00 PM",
-          "raw_start_utc": "2026/11/29 14:30:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "SC Freiburg",
-            "flag": "https://img.sofascore.com/api/v1/team/2538/image"
-          },
-          "team_b": {
-            "name": "RB Leipzig",
-            "flag": "https://img.sofascore.com/api/v1/team/36360/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/2538/image",
-        "channels": [],
-        "total_channels": 0
       },
       {
         "title": "TSG Hoffenheim vs FC Augsburg",
