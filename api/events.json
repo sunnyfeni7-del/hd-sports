@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-29T13:15:41.081546+00:00",
-  "event_count": 63,
+  "last_updated": "2026-11-29T13:20:43.778516+00:00",
+  "event_count": 62,
   "events": {
     "events": [
       {
@@ -752,46 +752,6 @@
         "total_channels": 2
       },
       {
-        "title": "ADO Den Haag vs FC Utrecht",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Live",
-        "is_hot": false,
-        "slug": "ado-den-haag-vs-fc-utrecht",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Nov 29, 2026, 05:15:00 PM",
-          "end_time_bst": "Nov 29, 2026, 07:35:00 PM",
-          "raw_start_utc": "2026/11/29 11:15:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "ADO Den Haag",
-            "flag": "https://img.sofascore.com/api/v1/team/2966/image"
-          },
-          "team_b": {
-            "name": "FC Utrecht",
-            "flag": "https://img.sofascore.com/api/v1/team/2948/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/2966/image",
-        "channels": [
-          {
-            "channel_name": "CRICFy LIVE",
-            "stream_type": "HLS",
-            "url": "http://193.47.62.41/hls/D222.m3u8",
-            "raw_link": "http://193.47.62.41/hls/D222.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-              "Referer": "http://www.fawanews.sc/",
-              "Origin": "http://www.fawanews.sc"
-            },
-            "drm_key": null
-          }
-        ],
-        "total_channels": 1
-      },
-      {
         "title": "Feyenoord vs AFC Ajax",
         "sport": "Football",
         "sub_category": "Football",
@@ -825,6 +785,58 @@
               "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
             },
             "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+          },
+          {
+            "channel_name": "LOW SERVER ",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.41/hls/D555AAAQQQQ.m3u8",
+            "raw_link": "http://193.47.62.41/hls/D555AAAQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
+          }
+        ],
+        "total_channels": 2
+      },
+      {
+        "title": "Fortuna Sittard vs SC Heerenveen",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Live",
+        "is_hot": false,
+        "slug": "fortuna-sittard-vs-sc-heerenveen",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Nov 29, 2026, 07:30:00 PM",
+          "end_time_bst": "Nov 29, 2026, 09:50:00 PM",
+          "raw_start_utc": "2026/11/29 13:30:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Fortuna Sittard",
+            "flag": "https://img.sofascore.com/api/v1/team/2957/image"
+          },
+          "team_b": {
+            "name": "SC Heerenveen",
+            "flag": "https://img.sofascore.com/api/v1/team/2964/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/2957/image",
+        "channels": [
+          {
+            "channel_name": "CRICFy LIVE",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.41/hls/D555AAAQQQQQ.m3u8",
+            "raw_link": "http://193.47.62.41/hls/D555AAAQQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
           }
         ],
         "total_channels": 1
@@ -2397,9 +2409,21 @@
               "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
             },
             "drm_key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
+          },
+          {
+            "channel_name": "LOW SERVER ",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.41/hls/DIIIIAAA.m3u8",
+            "raw_link": "http://193.47.62.41/hls/DIIIIAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
           }
         ],
-        "total_channels": 2
+        "total_channels": 3
       },
       {
         "title": "Toulouse vs Stade Rennais",
@@ -2486,33 +2510,6 @@
           }
         ],
         "total_channels": 1
-      },
-      {
-        "title": "Fortuna Sittard vs SC Heerenveen",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "fortuna-sittard-vs-sc-heerenveen",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Nov 29, 2026, 07:30:00 PM",
-          "end_time_bst": "Nov 29, 2026, 09:50:00 PM",
-          "raw_start_utc": "2026/11/29 13:30:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Fortuna Sittard",
-            "flag": "https://img.sofascore.com/api/v1/team/2957/image"
-          },
-          "team_b": {
-            "name": "SC Heerenveen",
-            "flag": "https://img.sofascore.com/api/v1/team/2964/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/2957/image",
-        "channels": [],
-        "total_channels": 0
       },
       {
         "title": "PEC Zwolle vs AZ Alkmaar",
