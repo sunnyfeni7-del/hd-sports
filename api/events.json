@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-29T17:46:59.250948+00:00",
-  "event_count": 42,
+  "last_updated": "2026-11-29T17:52:01.587477+00:00",
+  "event_count": 41,
   "events": {
     "events": [
       {
@@ -840,46 +840,6 @@
         "total_channels": 4
       },
       {
-        "title": "PEC Zwolle vs AZ Alkmaar",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Live",
-        "is_hot": false,
-        "slug": "pec-zwolle-vs-az-alkmaar",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Nov 29, 2026, 09:45:00 PM",
-          "end_time_bst": "Nov 30, 2026, 12:05:00 AM",
-          "raw_start_utc": "2026/11/29 15:45:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "PEC Zwolle",
-            "flag": "https://img.sofascore.com/api/v1/team/2971/image"
-          },
-          "team_b": {
-            "name": "AZ Alkmaar",
-            "flag": "https://img.sofascore.com/api/v1/team/2950/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/2971/image",
-        "channels": [
-          {
-            "channel_name": "CRICFy LIVE",
-            "stream_type": "HLS",
-            "url": "http://193.47.62.41/hls/H3333A.m3u8",
-            "raw_link": "http://193.47.62.41/hls/H3333A.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-              "Referer": "http://www.fawanews.sc/",
-              "Origin": "http://www.fawanews.sc"
-            },
-            "drm_key": null
-          }
-        ],
-        "total_channels": 1
-      },
-      {
         "title": "Gil Vicente vs Estoril Praia",
         "sport": "Football",
         "sub_category": "Football",
@@ -1219,9 +1179,31 @@
               "Referer": "https://gooz.aapmains.net"
             },
             "drm_key": null
+          },
+          {
+            "channel_name": "HD SERVER ",
+            "stream_type": "HLS",
+            "url": "https://chatgpt.hereisman.net/playlist/61433/load-playlist?",
+            "raw_link": "https://chatgpt.hereisman.net/playlist/61433/load-playlist?|Referer=https://gooz.aapmains.net",
+            "headers": {
+              "Referer": "https://gooz.aapmains.net"
+            },
+            "drm_key": null
+          },
+          {
+            "channel_name": "LOW SERVER ",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.59/hls/GGGGA.m3u8",
+            "raw_link": "http://193.47.62.59/hls/GGGGA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
           }
         ],
-        "total_channels": 1
+        "total_channels": 3
       },
       {
         "title": "Miami Dolphins vs New York Jets",
