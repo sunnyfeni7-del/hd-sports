@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-30T01:09:00.556503+00:00",
-  "event_count": 34,
+  "last_updated": "2026-11-30T03:24:35.893085+00:00",
+  "event_count": 27,
   "events": {
     "events": [
       {
@@ -203,233 +203,21 @@
             "raw_link": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
             "headers": {},
             "drm_key": null
+          },
+          {
+            "channel_name": "LOW SERVER ",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.41/hls/viii.m3u8",
+            "raw_link": "http://193.47.62.41/hls/viii.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
           }
         ],
-        "total_channels": 10
-      },
-      {
-        "title": "Internacional vs Red Bull Bragantino",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Live",
-        "is_hot": false,
-        "slug": "internacional-vs-red-bull-bragantino",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Nov 30, 2026, 03:30:00 AM",
-          "end_time_bst": "Nov 30, 2026, 05:50:00 AM",
-          "raw_start_utc": "2026/11/29 21:30:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Internacional",
-            "flag": "https://img.sofascore.com/api/v1/team/1966/image"
-          },
-          "team_b": {
-            "name": "Red Bull Bragantino",
-            "flag": "https://img.sofascore.com/api/v1/team/1999/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/1966/image",
-        "channels": [
-          {
-            "channel_name": "CRICFy LIVE",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/6onrfniyry/out/v1/f23069c61dbf4e00890a40b705a84079/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/6onrfniyry/out/v1/f23069c61dbf4e00890a40b705a84079/cenc.mpd",
-            "headers": {},
-            "drm_key": "d23f7433798a652a7d4f6791d9e1036c:4942eebd598b5727c5cc484cc62b52e8"
-          }
-        ],
-        "total_channels": 1
-      },
-      {
-        "title": "Mirassol vs Athletico",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Live",
-        "is_hot": false,
-        "slug": "mirassol-vs-athletico",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Nov 30, 2026, 03:30:00 AM",
-          "end_time_bst": "Nov 30, 2026, 05:50:00 AM",
-          "raw_start_utc": "2026/11/29 21:30:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Mirassol",
-            "flag": "https://img.sofascore.com/api/v1/team/21982/image"
-          },
-          "team_b": {
-            "name": "Athletico",
-            "flag": "https://img.sofascore.com/api/v1/team/1967/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/21982/image",
-        "channels": [
-          {
-            "channel_name": "CRICFy LIVE",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tirjor64kh/out/v1/fd2ed9916d994f09a3bd62b64141b9cb/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tirjor64kh/out/v1/fd2ed9916d994f09a3bd62b64141b9cb/cenc.mpd",
-            "headers": {},
-            "drm_key": "e23365c2ad97870c871712b73f0d6195:58709c714320bb862dbd07270df81c94"
-          }
-        ],
-        "total_channels": 1
-      },
-      {
-        "title": "Atletico Mineiro vs Vasco da Gama",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Live",
-        "is_hot": false,
-        "slug": "atletico-mineiro-vs-vasco-da-gama",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Nov 30, 2026, 04:30:00 AM",
-          "end_time_bst": "Nov 30, 2026, 06:50:00 AM",
-          "raw_start_utc": "2026/11/29 22:30:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Atlético Mineiro",
-            "flag": "https://img.sofascore.com/api/v1/team/1977/image"
-          },
-          "team_b": {
-            "name": "Vasco da Gama",
-            "flag": "https://img.sofascore.com/api/v1/team/1974/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/1977/image",
-        "channels": [
-          {
-            "channel_name": "CRICFy LIVE",
-            "stream_type": "DASH",
-            "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oy6rp0jwmf/out/v1/580ecf12bad24979baf8dd993dce053e/cenc.mpd",
-            "raw_link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oy6rp0jwmf/out/v1/580ecf12bad24979baf8dd993dce053e/cenc.mpd",
-            "headers": {},
-            "drm_key": "9dc40460c93087aea84d6315f08ecb64:f69c8d4624fddff4ca89bd0b31bdc4a7"
-          }
-        ],
-        "total_channels": 1
-      },
-      {
-        "title": "FC Porto vs Sporting CP",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Live",
-        "is_hot": false,
-        "slug": "fc-porto-vs-sporting-cp",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Nov 30, 2026, 02:30:00 AM",
-          "end_time_bst": "Nov 30, 2026, 04:50:00 AM",
-          "raw_start_utc": "2026/11/29 20:30:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "FC Porto",
-            "flag": "https://img.sofascore.com/api/v1/team/3002/image"
-          },
-          "team_b": {
-            "name": "Sporting CP",
-            "flag": "https://img.sofascore.com/api/v1/team/3001/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/3002/image",
-        "channels": [
-          {
-            "channel_name": "beIN SPORTS - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
-            "raw_link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "headers": {
-              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-            },
-            "drm_key": "4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c"
-          },
-          {
-            "channel_name": "D SPORTS - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "headers": {
-              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-            },
-            "drm_key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
-          },
-          {
-            "channel_name": "beIN SPANISH - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
-            "raw_link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "headers": {
-              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-            },
-            "drm_key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
-          },
-          {
-            "channel_name": "SportDigital Fussball",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?",
-            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "headers": {
-              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-            },
-            "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-          }
-        ],
-        "total_channels": 4
-      },
-      {
-        "title": "Los Angeles Chargers vs New England Patriots",
-        "sport": "American football",
-        "sub_category": "American football",
-        "status": "Live",
-        "is_hot": false,
-        "slug": "los-angeles-chargers-vs-new-england-patriots",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Nov 30, 2026, 03:05:00 AM",
-          "end_time_bst": "Nov 30, 2026, 06:05:00 AM",
-          "raw_start_utc": "2026/11/29 21:05:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Los Angeles Chargers",
-            "flag": "https://img.sofascore.com/api/v1/team/4429/image"
-          },
-          "team_b": {
-            "name": "New England Patriots",
-            "flag": "https://img.sofascore.com/api/v1/team/4424/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/4429/image",
-        "channels": [
-          {
-            "channel_name": "TSN SPORTS 1 - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "headers": {
-              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-            },
-            "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-          },
-          {
-            "channel_name": "TSN SPORTS 3 - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "headers": {
-              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-            },
-            "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
-          }
-        ],
-        "total_channels": 2
+        "total_channels": 11
       },
       {
         "title": "Cleveland Browns vs Las Vegas Raiders",
@@ -1198,60 +986,6 @@
           }
         ],
         "total_channels": 6
-      },
-      {
-        "title": "San Francisco 49ers vs Seattle Seahawks",
-        "sport": "American football",
-        "sub_category": "American football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "san-francisco-49ers-vs-seattle-seahawks",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Nov 30, 2026, 03:25:00 AM",
-          "end_time_bst": "Nov 30, 2026, 06:25:00 AM",
-          "raw_start_utc": "2026/11/29 21:25:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "San Francisco 49ers",
-            "flag": "https://img.sofascore.com/api/v1/team/4389/image"
-          },
-          "team_b": {
-            "name": "Seattle Seahawks",
-            "flag": "https://img.sofascore.com/api/v1/team/4430/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/4389/image",
-        "channels": [],
-        "total_channels": 0
-      },
-      {
-        "title": "Arizona Cardinals vs Washington Commanders",
-        "sport": "American football",
-        "sub_category": "American football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "arizona-cardinals-vs-washington-commanders",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Nov 30, 2026, 03:25:00 AM",
-          "end_time_bst": "Nov 30, 2026, 06:25:00 AM",
-          "raw_start_utc": "2026/11/29 21:25:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Arizona Cardinals",
-            "flag": "https://img.sofascore.com/api/v1/team/4412/image"
-          },
-          "team_b": {
-            "name": "Washington Commanders",
-            "flag": "https://img.sofascore.com/api/v1/team/4432/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/4412/image",
-        "channels": [],
-        "total_channels": 0
       },
       {
         "title": "Lecce vs Atalanta",
