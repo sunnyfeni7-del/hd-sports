@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-01T14:48:32.674943+00:00",
-  "event_count": 31,
+  "last_updated": "2026-12-01T14:53:35.481103+00:00",
+  "event_count": 30,
   "events": {
     "events": [
       {
@@ -294,56 +294,6 @@
         "total_channels": 9
       },
       {
-        "title": "South Korea U17 vs Japan U17",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Live",
-        "is_hot": false,
-        "slug": "south-korea-u17-vs-japan-u17",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 01, 2026, 07:00:00 PM",
-          "end_time_bst": "Dec 01, 2026, 09:20:00 PM",
-          "raw_start_utc": "2026/12/01 13:00:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "South Korea U17",
-            "flag": "https://img.sofascore.com/api/v1/team/22652/image"
-          },
-          "team_b": {
-            "name": "Japan U17",
-            "flag": "https://img.sofascore.com/api/v1/team/22618/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/22652/image",
-        "channels": [
-          {
-            "channel_name": "HD SERVER",
-            "stream_type": "HLS",
-            "url": "https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?",
-            "raw_link": "https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?|Referer=https://xlz.domainkqt.cc/",
-            "headers": {
-              "Referer": "https://xlz.domainkqt.cc/"
-            },
-            "drm_key": null
-          },
-          {
-            "channel_name": "LOW SERVER ",
-            "stream_type": "HLS",
-            "url": "http://193.47.62.55/hls/G555AAAAQQQ.m3u8",
-            "raw_link": "http://193.47.62.55/hls/G555AAAAQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-              "Referer": "http://www.fawanews.sc/",
-              "Origin": "http://www.fawanews.sc"
-            },
-            "drm_key": null
-          }
-        ],
-        "total_channels": 2
-      },
-      {
         "title": "Serbia U17 vs China U17",
         "sport": "Football",
         "sub_category": "Football",
@@ -483,9 +433,19 @@
               "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
             },
             "drm_key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
+          },
+          {
+            "channel_name": "HD SERVER ",
+            "stream_type": "HLS",
+            "url": "https://live3979.zundrixmediapipeline.com/live/channel4.m3u8?",
+            "raw_link": "https://live3979.zundrixmediapipeline.com/live/channel4.m3u8?|Referer=https://xlz.domainkqt.cc/",
+            "headers": {
+              "Referer": "https://xlz.domainkqt.cc/"
+            },
+            "drm_key": null
           }
         ],
-        "total_channels": 1
+        "total_channels": 2
       },
       {
         "title": "Formula 1",
