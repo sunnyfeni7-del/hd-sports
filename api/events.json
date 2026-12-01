@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T12:47:59.140827+00:00",
+  "last_updated": "2026-12-01T13:18:07.470937+00:00",
   "event_count": 36,
   "events": {
     "events": [
@@ -479,6 +479,54 @@
             "stream_type": "HLS",
             "url": "http://193.47.62.55/hls/G555AAAAQQQ.m3u8",
             "raw_link": "http://193.47.62.55/hls/G555AAAAQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
+          }
+        ],
+        "total_channels": 2
+      },
+      {
+        "title": "Serbia U17 vs China U17",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Live",
+        "is_hot": false,
+        "slug": "serbia-u17-vs-china-u17",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 01, 2026, 07:30:00 PM",
+          "end_time_bst": "Dec 01, 2026, 09:50:00 PM",
+          "raw_start_utc": "2026/12/01 13:30:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Serbia U17",
+            "flag": "https://img.sofascore.com/api/v1/team/22478/image"
+          },
+          "team_b": {
+            "name": "China U17",
+            "flag": "https://img.sofascore.com/api/v1/team/468402/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/22478/image",
+        "channels": [
+          {
+            "channel_name": "FOX SPORTS - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+            "headers": {},
+            "drm_key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
+          },
+          {
+            "channel_name": "LOW SERVER ",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.55/hls/G555AAAAQQQQ.m3u8",
+            "raw_link": "http://193.47.62.55/hls/G555AAAAQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "http://www.fawanews.sc/",
@@ -1234,42 +1282,6 @@
         "logo": "https://img.sofascore.com/api/v1/team/2527/image",
         "channels": [],
         "total_channels": 0
-      },
-      {
-        "title": "Serbia U17 vs China U17",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "serbia-u17-vs-china-u17",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 01, 2026, 07:30:00 PM",
-          "end_time_bst": "Dec 01, 2026, 09:50:00 PM",
-          "raw_start_utc": "2026/12/01 13:30:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Serbia U17",
-            "flag": "https://img.sofascore.com/api/v1/team/22478/image"
-          },
-          "team_b": {
-            "name": "China U17",
-            "flag": "https://img.sofascore.com/api/v1/team/468402/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/22478/image",
-        "channels": [
-          {
-            "channel_name": "FOX SPORTS - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-            "headers": {},
-            "drm_key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
-          }
-        ],
-        "total_channels": 1
       },
       {
         "title": "Greece U17 vs Ecuador U17",
