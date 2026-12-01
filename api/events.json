@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T18:46:23.074046+00:00",
+  "last_updated": "2026-12-01T19:31:09.549913+00:00",
   "event_count": 51,
   "events": {
     "events": [
@@ -330,6 +330,44 @@
           }
         ],
         "total_channels": 4
+      },
+      {
+        "title": "FC Bayern Munchen vs Hertha BSC",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Live",
+        "is_hot": false,
+        "slug": "fc-bayern-munchen-vs-hertha-bsc",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 02, 2026, 01:45:00 AM",
+          "end_time_bst": "Dec 02, 2026, 04:05:00 AM",
+          "raw_start_utc": "2026/12/01 19:45:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "FC Bayern München",
+            "flag": "https://img.sofascore.com/api/v1/team/2672/image"
+          },
+          "team_b": {
+            "name": "Hertha BSC",
+            "flag": "https://img.sofascore.com/api/v1/team/2528/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/2672/image",
+        "channels": [
+          {
+            "channel_name": "PREMIER SPORTS - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "headers": {
+              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+            },
+            "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
+          }
+        ],
+        "total_channels": 1
       },
       {
         "title": "Formula 1",
@@ -945,44 +983,6 @@
           }
         ],
         "total_channels": 4
-      },
-      {
-        "title": "FC Bayern Munchen vs Hertha BSC",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "fc-bayern-munchen-vs-hertha-bsc",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 02, 2026, 01:45:00 AM",
-          "end_time_bst": "Dec 02, 2026, 04:05:00 AM",
-          "raw_start_utc": "2026/12/01 19:45:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "FC Bayern München",
-            "flag": "https://img.sofascore.com/api/v1/team/2672/image"
-          },
-          "team_b": {
-            "name": "Hertha BSC",
-            "flag": "https://img.sofascore.com/api/v1/team/2528/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/2672/image",
-        "channels": [
-          {
-            "channel_name": "PREMIER SPORTS - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "headers": {
-              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-            },
-            "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
-          }
-        ],
-        "total_channels": 1
       },
       {
         "title": "Borussia Mgladbach vs Darmstadt 98",
