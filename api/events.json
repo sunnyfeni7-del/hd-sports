@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T07:56:41.796322+00:00",
+  "last_updated": "2026-12-01T09:47:11.960136+00:00",
   "event_count": 39,
   "events": {
     "events": [
@@ -177,8 +177,8 @@
           {
             "channel_name": "LOW SERVER",
             "stream_type": "HLS",
-            "url": "http://193.47.62.59/hls/RREGEGEAA.m3u8",
-            "raw_link": "http://193.47.62.59/hls/RREGEGEAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "url": "http://193.47.62.41/hls/viii.m3u8",
+            "raw_link": "http://193.47.62.41/hls/viii.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "http://www.fawanews.sc/",
@@ -252,6 +252,126 @@
           }
         ],
         "total_channels": 4
+      },
+      {
+        "title": "Kashiwa Reysol vs Cong An Ha Noi",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Live",
+        "is_hot": false,
+        "slug": "kashiwa-reysol-vs-cong-an-ha-noi",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 01, 2026, 04:00:00 PM",
+          "end_time_bst": "Dec 01, 2026, 06:20:00 PM",
+          "raw_start_utc": "2026/12/01 10:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Kashiwa Reysol",
+            "flag": "https://img.sofascore.com/api/v1/team/3140/image"
+          },
+          "team_b": {
+            "name": "Công An Hà Nội",
+            "flag": "https://img.sofascore.com/api/v1/team/193616/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/3140/image",
+        "channels": [
+          {
+            "channel_name": "LOW SERVER ",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.55/hls/GMMM.m3u8",
+            "raw_link": "http://193.47.62.55/hls/GMMM.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
+          }
+        ],
+        "total_channels": 1
+      },
+      {
+        "title": "Pohang Steelers vs Shanghai Port",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Live",
+        "is_hot": false,
+        "slug": "pohang-steelers-vs-shanghai-port",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 01, 2026, 04:00:00 PM",
+          "end_time_bst": "Dec 01, 2026, 06:20:00 PM",
+          "raw_start_utc": "2026/12/01 10:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Pohang Steelers",
+            "flag": "https://img.sofascore.com/api/v1/team/7650/image"
+          },
+          "team_b": {
+            "name": "Shanghai Port",
+            "flag": "https://img.sofascore.com/api/v1/team/41537/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/7650/image",
+        "channels": [
+          {
+            "channel_name": "LOW SERVER ",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.55/hls/GMMMA.m3u8",
+            "raw_link": "http://193.47.62.55/hls/GMMMA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
+          }
+        ],
+        "total_channels": 1
+      },
+      {
+        "title": "Vissel Kobe vs Newcastle Jets",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Live",
+        "is_hot": false,
+        "slug": "vissel-kobe-vs-newcastle-jets",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 01, 2026, 04:00:00 PM",
+          "end_time_bst": "Dec 01, 2026, 06:20:00 PM",
+          "raw_start_utc": "2026/12/01 10:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Vissel Kobe",
+            "flag": "https://img.sofascore.com/api/v1/team/3146/image"
+          },
+          "team_b": {
+            "name": "Newcastle Jets",
+            "flag": "https://img.sofascore.com/api/v1/team/2934/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/3146/image",
+        "channels": [
+          {
+            "channel_name": "LOW SERVER ",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.55/hls/GMMMAA.m3u8",
+            "raw_link": "http://193.47.62.55/hls/GMMMAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
+          }
+        ],
+        "total_channels": 1
       },
       {
         "title": "Formula 1",
@@ -815,87 +935,6 @@
           }
         ],
         "total_channels": 9
-      },
-      {
-        "title": "Kashiwa Reysol vs Cong An Ha Noi",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "kashiwa-reysol-vs-cong-an-ha-noi",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 01, 2026, 04:00:00 PM",
-          "end_time_bst": "Dec 01, 2026, 06:20:00 PM",
-          "raw_start_utc": "2026/12/01 10:00:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Kashiwa Reysol",
-            "flag": "https://img.sofascore.com/api/v1/team/3140/image"
-          },
-          "team_b": {
-            "name": "Công An Hà Nội",
-            "flag": "https://img.sofascore.com/api/v1/team/193616/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/3140/image",
-        "channels": [],
-        "total_channels": 0
-      },
-      {
-        "title": "Pohang Steelers vs Shanghai Port",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "pohang-steelers-vs-shanghai-port",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 01, 2026, 04:00:00 PM",
-          "end_time_bst": "Dec 01, 2026, 06:20:00 PM",
-          "raw_start_utc": "2026/12/01 10:00:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Pohang Steelers",
-            "flag": "https://img.sofascore.com/api/v1/team/7650/image"
-          },
-          "team_b": {
-            "name": "Shanghai Port",
-            "flag": "https://img.sofascore.com/api/v1/team/41537/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/7650/image",
-        "channels": [],
-        "total_channels": 0
-      },
-      {
-        "title": "Vissel Kobe vs Newcastle Jets",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "vissel-kobe-vs-newcastle-jets",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 01, 2026, 04:00:00 PM",
-          "end_time_bst": "Dec 01, 2026, 06:20:00 PM",
-          "raw_start_utc": "2026/12/01 10:00:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Vissel Kobe",
-            "flag": "https://img.sofascore.com/api/v1/team/3146/image"
-          },
-          "team_b": {
-            "name": "Newcastle Jets",
-            "flag": "https://img.sofascore.com/api/v1/team/2934/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/3146/image",
-        "channels": [],
-        "total_channels": 0
       },
       {
         "title": "Beijing Guoan vs Ratchaburi",
