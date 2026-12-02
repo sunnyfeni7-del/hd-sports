@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T19:19:06.841679+00:00",
+  "last_updated": "2026-12-02T19:22:20.357644+00:00",
   "event_count": 32,
   "events": {
     "events": [
@@ -239,6 +239,14 @@
         "logo": "https://img.sofascore.com/api/v1/team/44/image",
         "channels": [
           {
+            "channel_name": "FUBO SPORTS - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/piqxil2msx/out/v1/d7f4f63d6d22400abc3e83956523a283/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/piqxil2msx/out/v1/d7f4f63d6d22400abc3e83956523a283/cenc.mpd",
+            "headers": {},
+            "drm_key": "50fd949bc2c4da728257e2198a78d2ce:8ca9de2eab52e4d547b2a75e29165ee3"
+          },
+          {
             "channel_name": "NOVA SPORTS - AQ",
             "stream_type": "DASH",
             "url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
@@ -269,7 +277,7 @@
             "drm_key": null
           }
         ],
-        "total_channels": 3
+        "total_channels": 4
       },
       {
         "title": "Manchester City vs Leeds United",
@@ -297,6 +305,14 @@
         "logo": "https://img.sofascore.com/api/v1/team/17/image",
         "channels": [
           {
+            "channel_name": "FUBO SPORTS - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
+            "headers": {},
+            "drm_key": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298"
+          },
+          {
             "channel_name": "CRICFy LIVE ",
             "stream_type": "HLS",
             "url": "https://chatgpt.hereisman.net/playlist/61659/load-playlist-multi?",
@@ -319,7 +335,7 @@
             "drm_key": null
           }
         ],
-        "total_channels": 2
+        "total_channels": 3
       },
       {
         "title": "Bayer 04 Leverkusen vs RB Leipzig",
