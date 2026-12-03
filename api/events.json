@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T14:30:19.000516+00:00",
+  "last_updated": "2026-12-03T14:45:25.071673+00:00",
   "event_count": 21,
   "events": {
     "events": [
@@ -305,6 +305,50 @@
               "Origin": "http://www.fawanews.sc"
             },
             "drm_key": null
+          }
+        ],
+        "total_channels": 2
+      },
+      {
+        "title": "Brazil U17 vs Morocco U17",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Live",
+        "is_hot": false,
+        "slug": "brazil-u17-vs-morocco-u17",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 03, 2026, 09:00:00 PM",
+          "end_time_bst": "Dec 03, 2026, 11:20:00 PM",
+          "raw_start_utc": "2026/12/03 15:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Brazil U17",
+            "flag": "https://img.sofascore.com/api/v1/team/22586/image"
+          },
+          "team_b": {
+            "name": "Morocco U17",
+            "flag": "https://img.sofascore.com/api/v1/team/48862/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/22586/image",
+        "channels": [
+          {
+            "channel_name": "FOX SPORTS - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+            "headers": {},
+            "drm_key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
+          },
+          {
+            "channel_name": "D SPORTS - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
+            "headers": {},
+            "drm_key": "03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504"
           }
         ],
         "total_channels": 2
@@ -927,50 +971,6 @@
         "logo": "https://img.sofascore.com/api/v1/team/56021/image",
         "channels": [],
         "total_channels": 0
-      },
-      {
-        "title": "Brazil U17 vs Morocco U17",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "brazil-u17-vs-morocco-u17",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 03, 2026, 09:00:00 PM",
-          "end_time_bst": "Dec 03, 2026, 11:20:00 PM",
-          "raw_start_utc": "2026/12/03 15:00:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Brazil U17",
-            "flag": "https://img.sofascore.com/api/v1/team/22586/image"
-          },
-          "team_b": {
-            "name": "Morocco U17",
-            "flag": "https://img.sofascore.com/api/v1/team/48862/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/22586/image",
-        "channels": [
-          {
-            "channel_name": "FOX SPORTS - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-            "headers": {},
-            "drm_key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
-          },
-          {
-            "channel_name": "D SPORTS - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
-            "headers": {},
-            "drm_key": "03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504"
-          }
-        ],
-        "total_channels": 2
       },
       {
         "title": "Spain U17 vs Ireland U17",
