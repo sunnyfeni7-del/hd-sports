@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T17:00:56.252316+00:00",
+  "last_updated": "2026-12-03T17:16:10.805963+00:00",
   "event_count": 16,
   "events": {
     "events": [
@@ -202,6 +202,42 @@
           }
         ],
         "total_channels": 9
+      },
+      {
+        "title": "Al-Hilal vs Diriyah",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Live",
+        "is_hot": false,
+        "slug": "al-hilal-vs-diriyah",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 03, 2026, 11:30:00 PM",
+          "end_time_bst": "Dec 04, 2026, 01:50:00 AM",
+          "raw_start_utc": "2026/12/03 17:30:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al-Hilal",
+            "flag": "https://img.sofascore.com/api/v1/team/21895/image"
+          },
+          "team_b": {
+            "name": "Diriyah",
+            "flag": "https://img.sofascore.com/api/v1/team/853574/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/21895/image",
+        "channels": [
+          {
+            "channel_name": "FOX DEPORTES - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+            "headers": {},
+            "drm_key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
+          }
+        ],
+        "total_channels": 1
       },
       {
         "title": "Spain U17 vs Ireland U17",
@@ -799,42 +835,6 @@
           }
         ],
         "total_channels": 6
-      },
-      {
-        "title": "Al-Hilal vs Diriyah",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "al-hilal-vs-diriyah",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 03, 2026, 11:30:00 PM",
-          "end_time_bst": "Dec 04, 2026, 01:50:00 AM",
-          "raw_start_utc": "2026/12/03 17:30:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Al-Hilal",
-            "flag": "https://img.sofascore.com/api/v1/team/21895/image"
-          },
-          "team_b": {
-            "name": "Diriyah",
-            "flag": "https://img.sofascore.com/api/v1/team/853574/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/21895/image",
-        "channels": [
-          {
-            "channel_name": "FOX DEPORTES - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-            "headers": {},
-            "drm_key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
-          }
-        ],
-        "total_channels": 1
       },
       {
         "title": "Tottenham Hotspur vs Fulham",
