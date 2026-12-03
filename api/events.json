@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T07:58:38.301518+00:00",
+  "last_updated": "2026-12-03T09:49:04.500126+00:00",
   "event_count": 24,
   "events": {
     "events": [
@@ -125,18 +125,36 @@
           {
             "channel_name": "WILLOW - AQ",
             "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcmx4v563a/out/v1/3d4b73d572d14dd596bb4d7d9ea44505/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcmx4v563a/out/v1/3d4b73d572d14dd596bb4d7d9ea44505/cenc.mpd",
+            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/okogqfi87n/out/v1/325db00e13614e8796b6309387e6bd5b/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/okogqfi87n/out/v1/325db00e13614e8796b6309387e6bd5b/cenc.mpd",
             "headers": {},
-            "drm_key": "bbd5e928e4789ed5f723c6e25608e244:5a8999448bd8113d4b59715dd1ae73a1"
+            "drm_key": "465923850088267c809cd7eed6f7e3f2:f6d81cac26c3f60b8da2f8cec8ed41fa"
           },
           {
             "channel_name": "WILLOW - ALT",
             "stream_type": "DASH",
-            "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bcmx4v563a/out/v1/3d4b73d572d14dd596bb4d7d9ea44505/cenc.mpd",
-            "raw_link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bcmx4v563a/out/v1/3d4b73d572d14dd596bb4d7d9ea44505/cenc.mpd",
+            "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/okogqfi87n/out/v1/325db00e13614e8796b6309387e6bd5b/cenc.mpd",
+            "raw_link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/okogqfi87n/out/v1/325db00e13614e8796b6309387e6bd5b/cenc.mpd",
             "headers": {},
-            "drm_key": "bbd5e928e4789ed5f723c6e25608e244:5a8999448bd8113d4b59715dd1ae73a1"
+            "drm_key": "465923850088267c809cd7eed6f7e3f2:f6d81cac26c3f60b8da2f8cec8ed41fa"
+          },
+          {
+            "channel_name": "SKY CRICKET - AQ",
+            "stream_type": "HLS",
+            "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+            "raw_link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
+            "headers": {
+              "user-agent": "Mozilla"
+            },
+            "drm_key": null
+          },
+          {
+            "channel_name": "EUROSPORT - AQ",
+            "stream_type": "DASH",
+            "url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
+            "raw_link": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
+            "headers": {},
+            "drm_key": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814"
           },
           {
             "channel_name": "TAPMAD - AQ",
@@ -147,19 +165,15 @@
             "drm_key": null
           },
           {
-            "channel_name": "LOW SERVER ",
+            "channel_name": "FANCODE - IN",
             "stream_type": "HLS",
-            "url": "http://193.47.62.41/hls/R444.m3u8",
-            "raw_link": "http://193.47.62.41/hls/R444.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-              "Referer": "http://www.fawanews.sc/",
-              "Origin": "http://www.fawanews.sc"
-            },
+            "url": "https://in-mc-plive.fancode.com/mumbai/4250428_english_hls_ff85c8c0b063956_1ta-di_h264/1080p.m3u8?hdntl=Expires=1796372547~_GO=Generated~acl=/mumbai/4250428_english_hls_ff85c8c0b063956_1ta-di_h264/*~SessionID=cf9a86021a3a3f8daf96246a0323547d_playbox_20450a6c-7607-47~Signature=AWSYaUkMyiPIv4RT1zivsCScIQL-ExsodcsEnzaZs3x1eccLVQUSI_ySEz4zYbG0626Qd9wiTQf9J1JzOUJubP4JrqYL",
+            "raw_link": "https://in-mc-plive.fancode.com/mumbai/4250428_english_hls_ff85c8c0b063956_1ta-di_h264/1080p.m3u8?hdntl=Expires=1796372547~_GO=Generated~acl=/mumbai/4250428_english_hls_ff85c8c0b063956_1ta-di_h264/*~SessionID=cf9a86021a3a3f8daf96246a0323547d_playbox_20450a6c-7607-47~Signature=AWSYaUkMyiPIv4RT1zivsCScIQL-ExsodcsEnzaZs3x1eccLVQUSI_ySEz4zYbG0626Qd9wiTQf9J1JzOUJubP4JrqYL",
+            "headers": {},
             "drm_key": null
           }
         ],
-        "total_channels": 4
+        "total_channels": 6
       },
       {
         "title": "Formula 1",
