@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-03T14:45:25.071673+00:00",
-  "event_count": 21,
+  "last_updated": "2026-12-03T15:00:31.671567+00:00",
+  "event_count": 20,
   "events": {
     "events": [
       {
@@ -204,53 +204,115 @@
         "total_channels": 9
       },
       {
-        "title": "Italy U17 vs Belgium U17",
+        "title": "Al-Shabab vs Al-Ettifaq",
         "sport": "Football",
         "sub_category": "Football",
         "status": "Live",
         "is_hot": false,
-        "slug": "italy-u17-vs-belgium-u17",
+        "slug": "al-shabab-vs-al-ettifaq",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 03, 2026, 07:00:00 PM",
-          "end_time_bst": "Dec 03, 2026, 09:20:00 PM",
-          "raw_start_utc": "2026/12/03 13:00:00 +0000"
+          "start_time_bst": "Dec 03, 2026, 08:40:00 PM",
+          "end_time_bst": "Dec 03, 2026, 11:00:00 PM",
+          "raw_start_utc": "2026/12/03 14:40:00 +0000"
         },
         "teams": {
           "team_a": {
-            "name": "Italy U17",
-            "flag": "https://img.sofascore.com/api/v1/team/22616/image"
+            "name": "Al-Shabab",
+            "flag": "https://img.sofascore.com/api/v1/team/34313/image"
           },
           "team_b": {
-            "name": "Belgium U17",
-            "flag": "https://img.sofascore.com/api/v1/team/22583/image"
+            "name": "Al-Ettifaq",
+            "flag": "https://img.sofascore.com/api/v1/team/34318/image"
           }
         },
-        "logo": "https://img.sofascore.com/api/v1/team/22616/image",
+        "logo": "https://img.sofascore.com/api/v1/team/34313/image",
         "channels": [
           {
-            "channel_name": "FOX SPORTS - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-            "headers": {},
-            "drm_key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
+            "channel_name": "HD SERVER ",
+            "stream_type": "HLS",
+            "url": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8?",
+            "raw_link": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8?|Referer=https://xlz.domainkqt.cc/",
+            "headers": {
+              "Referer": "https://xlz.domainkqt.cc/"
+            },
+            "drm_key": null
           },
           {
-            "channel_name": "D SPORTS - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "channel_name": "ARABIC SD",
+            "stream_type": "HLS",
+            "url": "https://promaxsimo.publicvm.com/my/444/index.m3u8",
+            "raw_link": "https://promaxsimo.publicvm.com/my/444/index.m3u8|referer=https://p.korax90.co/origin=https://p.korax90.co",
             "headers": {
-              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+              "referer": "https://p.korax90.co/origin=https://p.korax90.co"
             },
-            "drm_key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
+            "drm_key": null
           },
           {
             "channel_name": "LOW SERVER ",
             "stream_type": "HLS",
-            "url": "http://193.47.62.41/hls/FIII.m3u8",
-            "raw_link": "http://193.47.62.41/hls/FIII.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "url": "http://193.47.62.44/hls/vvvv.m3u8",
+            "raw_link": "http://193.47.62.44/hls/vvvv.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
+          }
+        ],
+        "total_channels": 3
+      },
+      {
+        "title": "Al-Taawoun vs Abha",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Live",
+        "is_hot": false,
+        "slug": "al-taawoun-vs-abha",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 03, 2026, 08:45:00 PM",
+          "end_time_bst": "Dec 03, 2026, 11:05:00 PM",
+          "raw_start_utc": "2026/12/03 14:45:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Al-Taawoun",
+            "flag": "https://img.sofascore.com/api/v1/team/56021/image"
+          },
+          "team_b": {
+            "name": "Abha",
+            "flag": "https://img.sofascore.com/api/v1/team/168090/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/56021/image",
+        "channels": [
+          {
+            "channel_name": "HD SERVER ",
+            "stream_type": "HLS",
+            "url": "https://live3979.zundrixmediapipeline.com/live/channel16.m3u8?",
+            "raw_link": "https://live3979.zundrixmediapipeline.com/live/channel16.m3u8?|Referer=https://xlz.domainkqt.cc/",
+            "headers": {
+              "Referer": "https://xlz.domainkqt.cc/"
+            },
+            "drm_key": null
+          },
+          {
+            "channel_name": "ARABIC SD",
+            "stream_type": "HLS",
+            "url": "https://promaxsimo.publicvm.com/my/555/index.m3u8",
+            "raw_link": "https://promaxsimo.publicvm.com/my/555/index.m3u8|referer=https://p.korax90.co/origin=https://p.korax90.co",
+            "headers": {
+              "referer": "https://p.korax90.co/origin=https://p.korax90.co"
+            },
+            "drm_key": null
+          },
+          {
+            "channel_name": "LOW SERVER ",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.44/hls/vvvvA.m3u8",
+            "raw_link": "http://193.47.62.44/hls/vvvvA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "http://www.fawanews.sc/",
@@ -349,9 +411,41 @@
             "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
             "headers": {},
             "drm_key": "03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504"
+          },
+          {
+            "channel_name": "HD SERVER ",
+            "stream_type": "HLS",
+            "url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?",
+            "raw_link": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?|Referer=https://xlz.domainkqt.cc/",
+            "headers": {
+              "Referer": "https://xlz.domainkqt.cc/"
+            },
+            "drm_key": null
+          },
+          {
+            "channel_name": "ARABIC SD",
+            "stream_type": "HLS",
+            "url": "https://promaxsimo.publicvm.com/my/111/index.m3u8",
+            "raw_link": "https://promaxsimo.publicvm.com/my/111/index.m3u8|referer=https://p.korax90.co/origin=https://p.korax90.co",
+            "headers": {
+              "referer": "https://p.korax90.co/origin=https://p.korax90.co"
+            },
+            "drm_key": null
+          },
+          {
+            "channel_name": "LOW SERVER ",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.41/hls/FIII.m3u8",
+            "raw_link": "http://193.47.62.41/hls/FIII.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
           }
         ],
-        "total_channels": 2
+        "total_channels": 5
       },
       {
         "title": "Formula 1",
@@ -883,33 +977,6 @@
         "total_channels": 6
       },
       {
-        "title": "Al-Shabab vs Al-Ettifaq",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "al-shabab-vs-al-ettifaq",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 03, 2026, 08:40:00 PM",
-          "end_time_bst": "Dec 03, 2026, 11:00:00 PM",
-          "raw_start_utc": "2026/12/03 14:40:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Al-Shabab",
-            "flag": "https://img.sofascore.com/api/v1/team/34313/image"
-          },
-          "team_b": {
-            "name": "Al-Ettifaq",
-            "flag": "https://img.sofascore.com/api/v1/team/34318/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/34313/image",
-        "channels": [],
-        "total_channels": 0
-      },
-      {
         "title": "Al-Hilal vs Diriyah",
         "sport": "Football",
         "sub_category": "Football",
@@ -944,33 +1011,6 @@
           }
         ],
         "total_channels": 1
-      },
-      {
-        "title": "Al-Taawoun vs Abha",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "al-taawoun-vs-abha",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 03, 2026, 08:45:00 PM",
-          "end_time_bst": "Dec 03, 2026, 11:05:00 PM",
-          "raw_start_utc": "2026/12/03 14:45:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Al-Taawoun",
-            "flag": "https://img.sofascore.com/api/v1/team/56021/image"
-          },
-          "team_b": {
-            "name": "Abha",
-            "flag": "https://img.sofascore.com/api/v1/team/168090/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/56021/image",
-        "channels": [],
-        "total_channels": 0
       },
       {
         "title": "Spain U17 vs Ireland U17",
