@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T12:40:43.170641+00:00",
+  "last_updated": "2026-12-04T12:45:43.725263+00:00",
   "event_count": 29,
   "events": {
     "events": [
@@ -275,6 +275,50 @@
               "Origin": "http://www.fawanews.sc"
             },
             "drm_key": null
+          }
+        ],
+        "total_channels": 2
+      },
+      {
+        "title": "Mali U17 vs Venezuela U17",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Live",
+        "is_hot": false,
+        "slug": "mali-u17-vs-venezuela-u17",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 04, 2026, 07:00:00 PM",
+          "end_time_bst": "Dec 04, 2026, 09:20:00 PM",
+          "raw_start_utc": "2026/12/04 13:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Mali U17",
+            "flag": "https://img.sofascore.com/api/v1/team/203876/image"
+          },
+          "team_b": {
+            "name": "Venezuela U17",
+            "flag": "https://img.sofascore.com/api/v1/team/48841/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/203876/image",
+        "channels": [
+          {
+            "channel_name": "FOX SPORTS - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+            "headers": {},
+            "drm_key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
+          },
+          {
+            "channel_name": "D SPORTS - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
+            "headers": {},
+            "drm_key": "03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504"
           }
         ],
         "total_channels": 2
@@ -951,50 +995,6 @@
             "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
             "headers": {},
             "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-          }
-        ],
-        "total_channels": 2
-      },
-      {
-        "title": "Mali U17 vs Venezuela U17",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "mali-u17-vs-venezuela-u17",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 04, 2026, 07:00:00 PM",
-          "end_time_bst": "Dec 04, 2026, 09:20:00 PM",
-          "raw_start_utc": "2026/12/04 13:00:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Mali U17",
-            "flag": "https://img.sofascore.com/api/v1/team/203876/image"
-          },
-          "team_b": {
-            "name": "Venezuela U17",
-            "flag": "https://img.sofascore.com/api/v1/team/48841/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/203876/image",
-        "channels": [
-          {
-            "channel_name": "FOX SPORTS - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-            "headers": {},
-            "drm_key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
-          },
-          {
-            "channel_name": "D SPORTS - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
-            "headers": {},
-            "drm_key": "03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504"
           }
         ],
         "total_channels": 2
