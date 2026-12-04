@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T12:50:45.902661+00:00",
+  "last_updated": "2026-12-04T13:45:59.266482+00:00",
   "event_count": 29,
   "events": {
     "events": [
@@ -29,6 +29,16 @@
         "logo": "nulln",
         "channels": [
           {
+            "channel_name": "TSN SPORTS - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "headers": {
+              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+            },
+            "drm_key": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0"
+          },
+          {
             "channel_name": "SporTV BR - AQ",
             "stream_type": "DASH",
             "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd",
@@ -49,8 +59,8 @@
           {
             "channel_name": "CRICFy LIVE ",
             "stream_type": "HLS",
-            "url": "https://chatgpt.hereisman.net/playlist/61383/load-playlist-multi?",
-            "raw_link": "https://chatgpt.hereisman.net/playlist/61383/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "url": "https://chatgpt.hereisman.net/playlist/61789/load-playlist-multi?",
+            "raw_link": "https://chatgpt.hereisman.net/playlist/61789/load-playlist-multi?|Referer=https://gooz.aapmains.net",
             "headers": {
               "Referer": "https://gooz.aapmains.net"
             },
@@ -59,8 +69,8 @@
           {
             "channel_name": "SPORTSCAST - AQ",
             "stream_type": "HLS",
-            "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5d41776e-651d-4546-a1fb-7556a032fafa/master.m3u8",
-            "raw_link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5d41776e-651d-4546-a1fb-7556a032fafa/master.m3u8",
+            "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/14abfa6f-9d58-4a1e-bce6-822f72ebfc95/master.m3u8",
+            "raw_link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/14abfa6f-9d58-4a1e-bce6-822f72ebfc95/master.m3u8",
             "headers": {},
             "drm_key": null
           },
@@ -85,7 +95,7 @@
             "drm_key": "1118d83348830358060d408a72f56f29:648378946f2f70f43af47ff9bf3e329b"
           }
         ],
-        "total_channels": 6
+        "total_channels": 7
       },
       {
         "title": "Motogp",
@@ -418,6 +428,46 @@
           }
         ],
         "total_channels": 3
+      },
+      {
+        "title": "Greece U17 vs Senegal U17",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Live",
+        "is_hot": false,
+        "slug": "greece-u17-vs-senegal-u17",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 04, 2026, 08:00:00 PM",
+          "end_time_bst": "Dec 04, 2026, 10:20:00 PM",
+          "raw_start_utc": "2026/12/04 14:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Greece U17",
+            "flag": "https://img.sofascore.com/api/v1/team/22607/image"
+          },
+          "team_b": {
+            "name": "Senegal U17",
+            "flag": "https://img.sofascore.com/api/v1/team/323076/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/22607/image",
+        "channels": [
+          {
+            "channel_name": "LOW SERVER ",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.50/hls/H666Q.m3u8",
+            "raw_link": "http://193.47.62.50/hls/H666Q.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
+          }
+        ],
+        "total_channels": 1
       },
       {
         "title": "Smack Down",
@@ -1010,33 +1060,6 @@
           }
         ],
         "total_channels": 2
-      },
-      {
-        "title": "Greece U17 vs Senegal U17",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "greece-u17-vs-senegal-u17",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 04, 2026, 08:00:00 PM",
-          "end_time_bst": "Dec 04, 2026, 10:20:00 PM",
-          "raw_start_utc": "2026/12/04 14:00:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Greece U17",
-            "flag": "https://img.sofascore.com/api/v1/team/22607/image"
-          },
-          "team_b": {
-            "name": "Senegal U17",
-            "flag": "https://img.sofascore.com/api/v1/team/323076/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/22607/image",
-        "channels": [],
-        "total_channels": 0
       },
       {
         "title": "Japan U17 vs Colombia U17",
