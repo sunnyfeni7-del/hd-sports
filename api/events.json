@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T19:04:45.502004+00:00",
+  "last_updated": "2026-12-05T19:19:52.237414+00:00",
   "event_count": 66,
   "events": {
     "events": [
@@ -344,6 +344,54 @@
           }
         ],
         "total_channels": 5
+      },
+      {
+        "title": "Hannover 96 vs Hertha BSC",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Live",
+        "is_hot": false,
+        "slug": "hannover-96-vs-hertha-bsc",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 06, 2026, 01:30:00 AM",
+          "end_time_bst": "Dec 06, 2026, 03:50:00 AM",
+          "raw_start_utc": "2026/12/05 19:30:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Hannover 96",
+            "flag": "https://img.sofascore.com/api/v1/team/2541/image"
+          },
+          "team_b": {
+            "name": "Hertha BSC",
+            "flag": "https://img.sofascore.com/api/v1/team/2528/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/2541/image",
+        "channels": [
+          {
+            "channel_name": "SKY TOP EVENT - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "headers": {
+              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+            },
+            "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+          },
+          {
+            "channel_name": "SKY BUNDESLIGA - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecaigwgyua/out/v1/2ee814e65dda404693ce51fb41bd53a8/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecaigwgyua/out/v1/2ee814e65dda404693ce51fb41bd53a8/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "headers": {
+              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+            },
+            "drm_key": "6143636ed31683e00c86c4e1db64fcbf:bf6b251177b6b056366150d2ee8e40ad"
+          }
+        ],
+        "total_channels": 2
       },
       {
         "title": "Sparta Rotterdam vs NEC Nijmegen",
@@ -1316,54 +1364,6 @@
           }
         ],
         "total_channels": 1
-      },
-      {
-        "title": "Hannover 96 vs Hertha BSC",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "hannover-96-vs-hertha-bsc",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 06, 2026, 01:30:00 AM",
-          "end_time_bst": "Dec 06, 2026, 03:50:00 AM",
-          "raw_start_utc": "2026/12/05 19:30:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Hannover 96",
-            "flag": "https://img.sofascore.com/api/v1/team/2541/image"
-          },
-          "team_b": {
-            "name": "Hertha BSC",
-            "flag": "https://img.sofascore.com/api/v1/team/2528/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/2541/image",
-        "channels": [
-          {
-            "channel_name": "SKY TOP EVENT - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "headers": {
-              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-            },
-            "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
-          },
-          {
-            "channel_name": "SKY BUNDESLIGA - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecaigwgyua/out/v1/2ee814e65dda404693ce51fb41bd53a8/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecaigwgyua/out/v1/2ee814e65dda404693ce51fb41bd53a8/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "headers": {
-              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-            },
-            "drm_key": "6143636ed31683e00c86c4e1db64fcbf:bf6b251177b6b056366150d2ee8e40ad"
-          }
-        ],
-        "total_channels": 2
       },
       {
         "title": "Fortuna Sittard vs PEC Zwolle",
