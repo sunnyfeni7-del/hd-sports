@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-05T15:03:37.227017+00:00",
-  "event_count": 54,
+  "last_updated": "2026-12-05T15:08:35.750792+00:00",
+  "event_count": 51,
   "events": {
     "events": [
       {
@@ -495,6 +495,14 @@
             "drm_key": "116f74dc6f728b3d34f5a4da44b16a27:f7bc9541f7405fa3d17dde7d4d6233fb"
           },
           {
+            "channel_name": "SKY SPORT PL - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oln41tn1gj/out/v1/1247ce6ac92b4ee3be02e7082954348a/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oln41tn1gj/out/v1/1247ce6ac92b4ee3be02e7082954348a/cenc.mpd",
+            "headers": {},
+            "drm_key": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
+          },
+          {
             "channel_name": "NOVA SPORTS - AQ",
             "stream_type": "DASH",
             "url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
@@ -525,7 +533,7 @@
             "drm_key": null
           }
         ],
-        "total_channels": 4
+        "total_channels": 5
       },
       {
         "title": "Aston Villa vs Crystal Palace",
@@ -552,6 +560,14 @@
         },
         "logo": "https://img.sofascore.com/api/v1/team/40/image",
         "channels": [
+          {
+            "channel_name": "PEACOCK - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bznbkvomgj/out/v1/dab1d67aecaa4bdea44b718335b48817/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bznbkvomgj/out/v1/dab1d67aecaa4bdea44b718335b48817/cenc.mpd",
+            "headers": {},
+            "drm_key": "3919ff2f1a673a9cc3714e0e0bb50068:fe183174f70369e8b94ffc08693e0cb0"
+          },
           {
             "channel_name": "FUBO SPORTS - AQ",
             "stream_type": "DASH",
@@ -583,7 +599,7 @@
             "drm_key": null
           }
         ],
-        "total_channels": 3
+        "total_channels": 4
       },
       {
         "title": "Leeds United vs Ipswich Town",
@@ -808,70 +824,6 @@
           }
         ],
         "total_channels": 7
-      },
-      {
-        "title": "Real Racing Club vs Deportivo de A Coruna",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Live",
-        "is_hot": false,
-        "slug": "real-racing-club-vs-deportivo-de-a-coruna",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 05, 2026, 07:00:00 PM",
-          "end_time_bst": "Dec 05, 2026, 09:20:00 PM",
-          "raw_start_utc": "2026/12/05 13:00:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Real Racing Club",
-            "flag": "https://img.sofascore.com/api/v1/team/2835/image"
-          },
-          "team_b": {
-            "name": "Deportivo de A Coruña",
-            "flag": "https://img.sofascore.com/api/v1/team/2832/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/2835/image",
-        "channels": [
-          {
-            "channel_name": "DAZN SPORTS - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gsmu73qbzm/out/v1/13d0eb90ee814abea59ca0cf58ead923/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gsmu73qbzm/out/v1/13d0eb90ee814abea59ca0cf58ead923/cenc.mpd",
-            "headers": {},
-            "drm_key": "c7585ce6f875a280fdbf422ba91e7f7d:71d223ca0c1137654b656afab94757fd"
-          },
-          {
-            "channel_name": "beIN ENGLISH - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-            "headers": {},
-            "drm_key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
-          },
-          {
-            "channel_name": "D SPORTS - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "headers": {
-              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-            },
-            "drm_key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
-          },
-          {
-            "channel_name": "ESPN DEPORTES HD",
-            "stream_type": "HLS",
-            "url": "https://chatgpt.hereisman.net/playlist/61840/load-playlist-multi?",
-            "raw_link": "https://chatgpt.hereisman.net/playlist/61840/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-            "headers": {
-              "Referer": "https://gooz.aapmains.net"
-            },
-            "drm_key": null
-          }
-        ],
-        "total_channels": 4
       },
       {
         "title": "Rayo Vallecano vs Levante UD",
@@ -1250,42 +1202,6 @@
         "total_channels": 3
       },
       {
-        "title": "Real Sociedad B vs Leganes",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Live",
-        "is_hot": false,
-        "slug": "real-sociedad-b-vs-leganes",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 05, 2026, 07:00:00 PM",
-          "end_time_bst": "Dec 05, 2026, 09:20:00 PM",
-          "raw_start_utc": "2026/12/05 13:00:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Real Sociedad B",
-            "flag": "https://img.sofascore.com/api/v1/team/24360/image"
-          },
-          "team_b": {
-            "name": "Leganés",
-            "flag": "https://img.sofascore.com/api/v1/team/2845/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/24360/image",
-        "channels": [
-          {
-            "channel_name": "CRICFy LIVE",
-            "stream_type": "DASH",
-            "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-            "raw_link": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-            "headers": {},
-            "drm_key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
-          }
-        ],
-        "total_channels": 1
-      },
-      {
         "title": "SC Freiburg vs TSG Hoffenheim",
         "sport": "Football",
         "sub_category": "Football",
@@ -1391,46 +1307,6 @@
             "raw_link": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
             "headers": {},
             "drm_key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
-          }
-        ],
-        "total_channels": 1
-      },
-      {
-        "title": "Amedspor vs Alanyaspor",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Live",
-        "is_hot": false,
-        "slug": "amedspor-vs-alanyaspor",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 05, 2026, 07:00:00 PM",
-          "end_time_bst": "Dec 05, 2026, 09:20:00 PM",
-          "raw_start_utc": "2026/12/05 13:00:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Amedspor",
-            "flag": "https://img.sofascore.com/api/v1/team/207011/image"
-          },
-          "team_b": {
-            "name": "Alanyaspor",
-            "flag": "https://img.sofascore.com/api/v1/team/6362/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/207011/image",
-        "channels": [
-          {
-            "channel_name": "LOW SERVER ",
-            "stream_type": "HLS",
-            "url": "http://193.47.62.41/hls/JCCCAAA.m3u8",
-            "raw_link": "http://193.47.62.41/hls/JCCCAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-              "Referer": "http://www.fawanews.sc/",
-              "Origin": "http://www.fawanews.sc"
-            },
-            "drm_key": null
           }
         ],
         "total_channels": 1
