@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T10:17:04.905050+00:00",
+  "last_updated": "2026-12-05T11:47:30.122810+00:00",
   "event_count": 65,
   "events": {
     "events": [
@@ -29,14 +29,14 @@
         "logo": "nulln",
         "channels": [
           {
-            "channel_name": "TSN SPORTS - AQ",
+            "channel_name": "FANCODE - AQ",
             "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
             "headers": {
               "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
             },
-            "drm_key": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0"
+            "drm_key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
           },
           {
             "channel_name": "SporTV BR - AQ",
@@ -69,16 +69,16 @@
           {
             "channel_name": "SPORTSCAST - AQ",
             "stream_type": "HLS",
-            "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/14abfa6f-9d58-4a1e-bce6-822f72ebfc95/master.m3u8",
-            "raw_link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/14abfa6f-9d58-4a1e-bce6-822f72ebfc95/master.m3u8",
+            "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/70d0fe1b-c089-445f-ac42-367d8ea817ea/master.m3u8",
+            "raw_link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/70d0fe1b-c089-445f-ac42-367d8ea817ea/master.m3u8",
             "headers": {},
             "drm_key": null
           },
           {
             "channel_name": "LOW SERVER",
             "stream_type": "HLS",
-            "url": "http://193.47.62.55/hls/DDDDAAA.m3u8",
-            "raw_link": "http://193.47.62.55/hls/DDDDAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "url": "http://193.47.62.41/hls/H000AAA.m3u8",
+            "raw_link": "http://193.47.62.41/hls/H000AAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "http://www.fawanews.sc/",
@@ -196,6 +196,166 @@
           }
         ],
         "total_channels": 8
+      },
+      {
+        "title": "1. FC Kaiserslautern vs SpVgg Greuther Furth",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Live",
+        "is_hot": false,
+        "slug": "1-fc-kaiserslautern-vs-spvgg-greuther-furth",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 05, 2026, 06:00:00 PM",
+          "end_time_bst": "Dec 05, 2026, 08:20:00 PM",
+          "raw_start_utc": "2026/12/05 12:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "1. FC Kaiserslautern",
+            "flag": "https://img.sofascore.com/api/v1/team/2675/image"
+          },
+          "team_b": {
+            "name": "SpVgg Greuther Fürth",
+            "flag": "https://img.sofascore.com/api/v1/team/2551/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/2675/image",
+        "channels": [
+          {
+            "channel_name": "LOW SERVER ",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.41/hls/htttA.m3u8",
+            "raw_link": "http://193.47.62.41/hls/htttA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
+          }
+        ],
+        "total_channels": 1
+      },
+      {
+        "title": "Karlsruher SC vs Holstein Kiel",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Live",
+        "is_hot": false,
+        "slug": "karlsruher-sc-vs-holstein-kiel",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 05, 2026, 06:00:00 PM",
+          "end_time_bst": "Dec 05, 2026, 08:20:00 PM",
+          "raw_start_utc": "2026/12/05 12:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Karlsruher SC",
+            "flag": "https://img.sofascore.com/api/v1/team/2553/image"
+          },
+          "team_b": {
+            "name": "Holstein Kiel",
+            "flag": "https://img.sofascore.com/api/v1/team/2573/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/2553/image",
+        "channels": [
+          {
+            "channel_name": "LOW SERVER ",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.41/hls/htttAA.m3u8",
+            "raw_link": "http://193.47.62.41/hls/htttAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
+          }
+        ],
+        "total_channels": 1
+      },
+      {
+        "title": "1. FC Nurnberg vs VfL Bochum 1848",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Live",
+        "is_hot": false,
+        "slug": "1-fc-nurnberg-vs-vfl-bochum-1848",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 05, 2026, 06:00:00 PM",
+          "end_time_bst": "Dec 05, 2026, 08:20:00 PM",
+          "raw_start_utc": "2026/12/05 12:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "1. FC Nürnberg",
+            "flag": "https://img.sofascore.com/api/v1/team/2523/image"
+          },
+          "team_b": {
+            "name": "VfL Bochum 1848",
+            "flag": "https://img.sofascore.com/api/v1/team/2542/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/2523/image",
+        "channels": [
+          {
+            "channel_name": "LOW SERVER ",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.41/hls/htttAAA.m3u8",
+            "raw_link": "http://193.47.62.41/hls/htttAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
+          }
+        ],
+        "total_channels": 1
+      },
+      {
+        "title": "Konyaspor vs Gaziantep FK",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Live",
+        "is_hot": false,
+        "slug": "konyaspor-vs-gaziantep-fk",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 05, 2026, 04:30:00 PM",
+          "end_time_bst": "Dec 05, 2026, 06:50:00 PM",
+          "raw_start_utc": "2026/12/05 10:30:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Konyaspor",
+            "flag": "https://img.sofascore.com/api/v1/team/3085/image"
+          },
+          "team_b": {
+            "name": "Gaziantep FK",
+            "flag": "https://img.sofascore.com/api/v1/team/5138/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/3085/image",
+        "channels": [
+          {
+            "channel_name": "CRICFy LIVE",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.41/hls/H000AAAA.m3u8",
+            "raw_link": "http://193.47.62.41/hls/H000AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
+          }
+        ],
+        "total_channels": 1
       },
       {
         "title": "Smack Down",
@@ -1599,8 +1759,21 @@
           }
         },
         "logo": "https://img.sofascore.com/api/v1/team/168094/image",
-        "channels": [],
-        "total_channels": 0
+        "channels": [
+          {
+            "channel_name": "LOW SERVER ",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.41/hls/KTTT.m3u8",
+            "raw_link": "http://193.47.62.41/hls/KTTT.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
+          }
+        ],
+        "total_channels": 1
       },
       {
         "title": "Al-Riyadh vs Al-Hazem",
@@ -1916,98 +2089,6 @@
         "logo": "https://img.sofascore.com/api/v1/team/3/image",
         "channels": [],
         "total_channels": 0
-      },
-      {
-        "title": "1. FC Kaiserslautern vs SpVgg Greuther Furth",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "1-fc-kaiserslautern-vs-spvgg-greuther-furth",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 05, 2026, 06:00:00 PM",
-          "end_time_bst": "Dec 05, 2026, 08:20:00 PM",
-          "raw_start_utc": "2026/12/05 12:00:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "1. FC Kaiserslautern",
-            "flag": "https://img.sofascore.com/api/v1/team/2675/image"
-          },
-          "team_b": {
-            "name": "SpVgg Greuther Fürth",
-            "flag": "https://img.sofascore.com/api/v1/team/2551/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/2675/image",
-        "channels": [],
-        "total_channels": 0
-      },
-      {
-        "title": "Karlsruher SC vs Holstein Kiel",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "karlsruher-sc-vs-holstein-kiel",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 05, 2026, 06:00:00 PM",
-          "end_time_bst": "Dec 05, 2026, 08:20:00 PM",
-          "raw_start_utc": "2026/12/05 12:00:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Karlsruher SC",
-            "flag": "https://img.sofascore.com/api/v1/team/2553/image"
-          },
-          "team_b": {
-            "name": "Holstein Kiel",
-            "flag": "https://img.sofascore.com/api/v1/team/2573/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/2553/image",
-        "channels": [],
-        "total_channels": 0
-      },
-      {
-        "title": "1. FC Nurnberg vs VfL Bochum 1848",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "1-fc-nurnberg-vs-vfl-bochum-1848",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 05, 2026, 06:00:00 PM",
-          "end_time_bst": "Dec 05, 2026, 08:20:00 PM",
-          "raw_start_utc": "2026/12/05 12:00:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "1. FC Nürnberg",
-            "flag": "https://img.sofascore.com/api/v1/team/2523/image"
-          },
-          "team_b": {
-            "name": "VfL Bochum 1848",
-            "flag": "https://img.sofascore.com/api/v1/team/2542/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/2523/image",
-        "channels": [
-          {
-            "channel_name": "SKY TOP EVENT - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "headers": {
-              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-            },
-            "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
-          }
-        ],
-        "total_channels": 1
       },
       {
         "title": "Hannover 96 vs Hertha BSC",
@@ -2492,33 +2573,6 @@
           }
         ],
         "total_channels": 1
-      },
-      {
-        "title": "Konyaspor vs Gaziantep FK",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "konyaspor-vs-gaziantep-fk",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 05, 2026, 04:30:00 PM",
-          "end_time_bst": "Dec 05, 2026, 06:50:00 PM",
-          "raw_start_utc": "2026/12/05 10:30:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Konyaspor",
-            "flag": "https://img.sofascore.com/api/v1/team/3085/image"
-          },
-          "team_b": {
-            "name": "Gaziantep FK",
-            "flag": "https://img.sofascore.com/api/v1/team/5138/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/3085/image",
-        "channels": [],
-        "total_channels": 0
       },
       {
         "title": "Amedspor vs Alanyaspor",
