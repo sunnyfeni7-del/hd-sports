@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-05T17:19:15.129389+00:00",
-  "event_count": 37,
+  "last_updated": "2026-12-05T17:24:16.901886+00:00",
+  "event_count": 35,
   "events": {
     "events": [
       {
@@ -518,72 +518,6 @@
         "total_channels": 8
       },
       {
-        "title": "Rayo Vallecano vs Levante UD",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Live",
-        "is_hot": false,
-        "slug": "rayo-vallecano-vs-levante-ud",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 05, 2026, 09:15:00 PM",
-          "end_time_bst": "Dec 05, 2026, 11:35:00 PM",
-          "raw_start_utc": "2026/12/05 15:15:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Rayo Vallecano",
-            "flag": "https://img.sofascore.com/api/v1/team/2818/image"
-          },
-          "team_b": {
-            "name": "Levante UD",
-            "flag": "https://img.sofascore.com/api/v1/team/2849/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/2818/image",
-        "channels": [
-          {
-            "channel_name": "DAZN SPORTS - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b8kewgnsj0/out/v1/45b2d5dac7894765baaa2ceaa872a010/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b8kewgnsj0/out/v1/45b2d5dac7894765baaa2ceaa872a010/cenc.mpd",
-            "headers": {},
-            "drm_key": "03883a99174f7f407d48cc9464929721:9df2eb15ad5efdfd846323d4eb7d3528"
-          },
-          {
-            "channel_name": "beIN ENGLISH - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-            "headers": {},
-            "drm_key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
-          },
-          {
-            "channel_name": "ESPN DEPORTES HD ",
-            "stream_type": "HLS",
-            "url": "https://chatgpt.hereisman.net/playlist/61855/load-playlist-multi?",
-            "raw_link": "https://chatgpt.hereisman.net/playlist/61855/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-            "headers": {
-              "Referer": "https://gooz.aapmains.net"
-            },
-            "drm_key": null
-          },
-          {
-            "channel_name": "LOW SERVER ",
-            "stream_type": "HLS",
-            "url": "http://193.47.62.41/hls/J5555AAA.m3u8",
-            "raw_link": "http://193.47.62.41/hls/J5555AAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-              "Referer": "http://www.fawanews.sc/",
-              "Origin": "http://www.fawanews.sc"
-            },
-            "drm_key": null
-          }
-        ],
-        "total_channels": 4
-      },
-      {
         "title": "Villarreal vs Real Sociedad",
         "sport": "Football",
         "sub_category": "Football",
@@ -608,6 +542,14 @@
         },
         "logo": "https://img.sofascore.com/api/v1/team/2819/image",
         "channels": [
+          {
+            "channel_name": "DAZN SPORTS - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yxokkf99nw/out/v1/be5678b32e2b470196740ea9926e6cc2/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yxokkf99nw/out/v1/be5678b32e2b470196740ea9926e6cc2/cenc.mpd",
+            "headers": {},
+            "drm_key": "726dd7c33bc958cf5c959549327b9cec:ca9988ad7db4078ab7df8871ff8a5440"
+          },
           {
             "channel_name": "beIN ENGLISH - AQ",
             "stream_type": "DASH",
@@ -639,7 +581,7 @@
             "drm_key": null
           }
         ],
-        "total_channels": 3
+        "total_channels": 4
       },
       {
         "title": "LOSC Lille vs AJ Auxerre",
@@ -804,42 +746,6 @@
           }
         ],
         "total_channels": 3
-      },
-      {
-        "title": "CE Sabadell vs Eibar",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Live",
-        "is_hot": false,
-        "slug": "ce-sabadell-vs-eibar",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 05, 2026, 09:15:00 PM",
-          "end_time_bst": "Dec 05, 2026, 11:35:00 PM",
-          "raw_start_utc": "2026/12/05 15:15:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "CE Sabadell",
-            "flag": "https://img.sofascore.com/api/v1/team/24335/image"
-          },
-          "team_b": {
-            "name": "Eibar",
-            "flag": "https://img.sofascore.com/api/v1/team/2839/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/24335/image",
-        "channels": [
-          {
-            "channel_name": "CRICFy LIVE",
-            "stream_type": "DASH",
-            "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-            "raw_link": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-            "headers": {},
-            "drm_key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
-          }
-        ],
-        "total_channels": 1
       },
       {
         "title": "FC Andorra vs Real Oviedo",
