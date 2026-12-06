@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-06T13:19:29.160060+00:00",
-  "event_count": 58,
+  "last_updated": "2026-12-06T13:35:57.277973+00:00",
+  "event_count": 55,
   "events": {
     "events": [
       {
@@ -318,106 +318,6 @@
         "total_channels": 8
       },
       {
-        "title": "Genoa vs Torino",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Live",
-        "is_hot": false,
-        "slug": "genoa-vs-torino",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 06, 2026, 05:30:00 PM",
-          "end_time_bst": "Dec 06, 2026, 07:50:00 PM",
-          "raw_start_utc": "2026/12/06 11:30:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Genoa",
-            "flag": "https://img.sofascore.com/api/v1/team/2713/image"
-          },
-          "team_b": {
-            "name": "Torino",
-            "flag": "https://img.sofascore.com/api/v1/team/2696/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/2713/image",
-        "channels": [
-          {
-            "channel_name": "DAZN SPORTS - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wauudnkgdx/out/v1/2a7646b0c5d34739b4eb22f99d2f3bae/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wauudnkgdx/out/v1/2a7646b0c5d34739b4eb22f99d2f3bae/cenc.mpd",
-            "headers": {},
-            "drm_key": "118da6b28302b24615bbadf868bc6228:9ddc76b13b9c29e0a9448d825de957f0"
-          },
-          {
-            "channel_name": "PARAMOUNT+ - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0vsaega2q3/out/v1/be07786e99bf4ed08e5a21767adf5bb1/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0vsaega2q3/out/v1/be07786e99bf4ed08e5a21767adf5bb1/cenc.mpd",
-            "headers": {},
-            "drm_key": "7509fbf865626eeed468f02b005c5fc9:94e23931fb0a76aa8cc26f835ae9ddba"
-          },
-          {
-            "channel_name": "FUBO SPORTS - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
-            "headers": {},
-            "drm_key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
-          },
-          {
-            "channel_name": "beIN ENGLISH - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "headers": {
-              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-            },
-            "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-          },
-          {
-            "channel_name": "DAZN ITALIA - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f1lyky0mbd/out/v1/ea07434f3607479fa7ffbea60c642497/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f1lyky0mbd/out/v1/ea07434f3607479fa7ffbea60c642497/cenc.mpd",
-            "headers": {},
-            "drm_key": "9d3a11e0dc1c1f0ae63b96146afd75fb:04437097902ce6f1460f6338d39e5968"
-          },
-          {
-            "channel_name": "SPORT 1 CZ - AQ",
-            "stream_type": "DASH",
-            "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-            "raw_link": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-            "headers": {},
-            "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-          },
-          {
-            "channel_name": "CRICFy LIVE ",
-            "stream_type": "HLS",
-            "url": "https://chatgpt.hereisman.net/playlist/61955/load-playlist-multi?",
-            "raw_link": "https://chatgpt.hereisman.net/playlist/61955/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-            "headers": {
-              "Referer": "https://gooz.aapmains.net"
-            },
-            "drm_key": null
-          },
-          {
-            "channel_name": "LOW SERVER ",
-            "stream_type": "HLS",
-            "url": "http://193.47.62.50/hls/FTTTTAAAAA.m3u8",
-            "raw_link": "http://193.47.62.50/hls/FTTTTAAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-              "Referer": "http://www.fawanews.sc/",
-              "Origin": "http://www.fawanews.sc"
-            },
-            "drm_key": null
-          }
-        ],
-        "total_channels": 8
-      },
-      {
         "title": "Osasuna vs Elche",
         "sport": "Football",
         "sub_category": "Football",
@@ -702,46 +602,6 @@
         "total_channels": 2
       },
       {
-        "title": "Go Ahead Eagles vs FC Twente",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Live",
-        "is_hot": false,
-        "slug": "go-ahead-eagles-vs-fc-twente",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 06, 2026, 07:30:00 PM",
-          "end_time_bst": "Dec 06, 2026, 09:50:00 PM",
-          "raw_start_utc": "2026/12/06 13:30:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Go Ahead Eagles",
-            "flag": "https://img.sofascore.com/api/v1/team/2979/image"
-          },
-          "team_b": {
-            "name": "FC Twente",
-            "flag": "https://img.sofascore.com/api/v1/team/2955/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/2979/image",
-        "channels": [
-          {
-            "channel_name": "LOW SERVER ",
-            "stream_type": "HLS",
-            "url": "http://193.47.62.55/hls/K444AAAQQQQ.m3u8",
-            "raw_link": "http://193.47.62.55/hls/K444AAAQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-              "Referer": "http://www.fawanews.sc/",
-              "Origin": "http://www.fawanews.sc"
-            },
-            "drm_key": null
-          }
-        ],
-        "total_channels": 1
-      },
-      {
         "title": "AFC Ajax vs FC Utrecht",
         "sport": "Football",
         "sub_category": "Football",
@@ -862,46 +722,6 @@
           }
         ],
         "total_channels": 2
-      },
-      {
-        "title": "Genclerbirligi vs Eyupspor",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Live",
-        "is_hot": false,
-        "slug": "genclerbirligi-vs-eyupspor",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 06, 2026, 07:00:00 PM",
-          "end_time_bst": "Dec 06, 2026, 09:20:00 PM",
-          "raw_start_utc": "2026/12/06 13:00:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Gençlerbirliği",
-            "flag": "https://img.sofascore.com/api/v1/team/7802/image"
-          },
-          "team_b": {
-            "name": "Eyüpspor",
-            "flag": "https://img.sofascore.com/api/v1/team/7040/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/7802/image",
-        "channels": [
-          {
-            "channel_name": "LOW SERVER ",
-            "stream_type": "HLS",
-            "url": "http://193.47.62.55/hls/H666QQQQQA.m3u8",
-            "raw_link": "http://193.47.62.55/hls/H666QQQQQA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-              "Referer": "http://www.fawanews.sc/",
-              "Origin": "http://www.fawanews.sc"
-            },
-            "drm_key": null
-          }
-        ],
-        "total_channels": 1
       },
       {
         "title": "Smack Down",
@@ -1408,8 +1228,21 @@
           }
         },
         "logo": "https://img.sofascore.com/api/v1/team/48/image",
-        "channels": [],
-        "total_channels": 0
+        "channels": [
+          {
+            "channel_name": "LOW SERVER ",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.41/hls/MPMPMP.m3u8",
+            "raw_link": "http://193.47.62.41/hls/MPMPMP.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
+          }
+        ],
+        "total_channels": 1
       },
       {
         "title": "Newcastle United vs Sunderland",
@@ -1435,8 +1268,31 @@
           }
         },
         "logo": "https://img.sofascore.com/api/v1/team/39/image",
-        "channels": [],
-        "total_channels": 0
+        "channels": [
+          {
+            "channel_name": "CRICFy LIVE",
+            "stream_type": "HLS",
+            "url": "https://chatgpt.hereisman.net/playlist/61962/load-playlist-multi?",
+            "raw_link": "https://chatgpt.hereisman.net/playlist/61962/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "headers": {
+              "Referer": "https://gooz.aapmains.net"
+            },
+            "drm_key": null
+          },
+          {
+            "channel_name": "LOW SERVER ",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.44/hls/MPMPMPA.m3u8",
+            "raw_link": "http://193.47.62.44/hls/MPMPMPA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
+          }
+        ],
+        "total_channels": 2
       },
       {
         "title": "Lazio vs Atalanta",
