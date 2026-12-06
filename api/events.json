@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T11:47:45.220906+00:00",
+  "last_updated": "2026-12-06T12:17:54.051804+00:00",
   "event_count": 59,
   "events": {
     "events": [
@@ -351,6 +351,54 @@
             "stream_type": "HLS",
             "url": "http://193.47.62.55/hls/G555AAAA.m3u8",
             "raw_link": "http://193.47.62.55/hls/G555AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
+          }
+        ],
+        "total_channels": 2
+      },
+      {
+        "title": "VfL Wolfsburg vs 1. FC Magdeburg",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Live",
+        "is_hot": false,
+        "slug": "vfl-wolfsburg-vs-1-fc-magdeburg",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 06, 2026, 06:30:00 PM",
+          "end_time_bst": "Dec 06, 2026, 08:50:00 PM",
+          "raw_start_utc": "2026/12/06 12:30:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "VfL Wolfsburg",
+            "flag": "https://img.sofascore.com/api/v1/team/2524/image"
+          },
+          "team_b": {
+            "name": "1. FC Magdeburg",
+            "flag": "https://img.sofascore.com/api/v1/team/2591/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/2524/image",
+        "channels": [
+          {
+            "channel_name": "SKY BUNDESLIGA - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrejffyflm/out/v1/ad9a8d717bfc45d095f23a92925d7b1f/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrejffyflm/out/v1/ad9a8d717bfc45d095f23a92925d7b1f/cenc.mpd",
+            "headers": {},
+            "drm_key": "5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966"
+          },
+          {
+            "channel_name": "LOW SERVER ",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.55/hls/Q888QQQAAAA.m3u8",
+            "raw_link": "http://193.47.62.55/hls/Q888QQQAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "http://www.fawanews.sc/",
@@ -1652,33 +1700,6 @@
           }
         },
         "logo": "https://img.sofascore.com/api/v1/team/2526/image",
-        "channels": [],
-        "total_channels": 0
-      },
-      {
-        "title": "VfL Wolfsburg vs 1. FC Magdeburg",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "vfl-wolfsburg-vs-1-fc-magdeburg",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 06, 2026, 06:30:00 PM",
-          "end_time_bst": "Dec 06, 2026, 08:50:00 PM",
-          "raw_start_utc": "2026/12/06 12:30:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "VfL Wolfsburg",
-            "flag": "https://img.sofascore.com/api/v1/team/2524/image"
-          },
-          "team_b": {
-            "name": "1. FC Magdeburg",
-            "flag": "https://img.sofascore.com/api/v1/team/2591/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/2524/image",
         "channels": [],
         "total_channels": 0
       },
