@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T13:35:57.277973+00:00",
+  "last_updated": "2026-12-06T13:46:05.814807+00:00",
   "event_count": 55,
   "events": {
     "events": [
@@ -318,6 +318,144 @@
         "total_channels": 8
       },
       {
+        "title": "Everton vs Fulham",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Live",
+        "is_hot": false,
+        "slug": "everton-vs-fulham",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 06, 2026, 08:00:00 PM",
+          "end_time_bst": "Dec 06, 2026, 10:20:00 PM",
+          "raw_start_utc": "2026/12/06 14:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Everton",
+            "flag": "https://img.sofascore.com/api/v1/team/48/image"
+          },
+          "team_b": {
+            "name": "Fulham",
+            "flag": "https://img.sofascore.com/api/v1/team/43/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/48/image",
+        "channels": [
+          {
+            "channel_name": "LOW SERVER ",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.41/hls/MPMPMP.m3u8",
+            "raw_link": "http://193.47.62.41/hls/MPMPMP.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
+          }
+        ],
+        "total_channels": 1
+      },
+      {
+        "title": "Newcastle United vs Sunderland",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Live",
+        "is_hot": false,
+        "slug": "newcastle-united-vs-sunderland",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 06, 2026, 08:00:00 PM",
+          "end_time_bst": "Dec 06, 2026, 10:20:00 PM",
+          "raw_start_utc": "2026/12/06 14:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Newcastle United",
+            "flag": "https://img.sofascore.com/api/v1/team/39/image"
+          },
+          "team_b": {
+            "name": "Sunderland",
+            "flag": "https://img.sofascore.com/api/v1/team/41/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/39/image",
+        "channels": [
+          {
+            "channel_name": "CRICFy LIVE",
+            "stream_type": "HLS",
+            "url": "https://chatgpt.hereisman.net/playlist/61962/load-playlist-multi?",
+            "raw_link": "https://chatgpt.hereisman.net/playlist/61962/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+            "headers": {
+              "Referer": "https://gooz.aapmains.net"
+            },
+            "drm_key": null
+          },
+          {
+            "channel_name": "LOW SERVER ",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.44/hls/MPMPMPA.m3u8",
+            "raw_link": "http://193.47.62.44/hls/MPMPMPA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
+          }
+        ],
+        "total_channels": 2
+      },
+      {
+        "title": "Lazio vs Atalanta",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Live",
+        "is_hot": false,
+        "slug": "lazio-vs-atalanta",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 06, 2026, 08:00:00 PM",
+          "end_time_bst": "Dec 06, 2026, 10:20:00 PM",
+          "raw_start_utc": "2026/12/06 14:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Lazio",
+            "flag": "https://img.sofascore.com/api/v1/team/2699/image"
+          },
+          "team_b": {
+            "name": "Atalanta",
+            "flag": "https://img.sofascore.com/api/v1/team/2686/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/2699/image",
+        "channels": [
+          {
+            "channel_name": "SPORT 1 CZ - AQ",
+            "stream_type": "DASH",
+            "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+            "raw_link": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+            "headers": {},
+            "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+          },
+          {
+            "channel_name": "LOW SERVER ",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.55/hls/JTTTQQQ.m3u8",
+            "raw_link": "http://193.47.62.55/hls/JTTTQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
+          }
+        ],
+        "total_channels": 2
+      },
+      {
         "title": "Osasuna vs Elche",
         "sport": "Football",
         "sub_category": "Football",
@@ -408,6 +546,74 @@
           }
         ],
         "total_channels": 7
+      },
+      {
+        "title": "Troyes vs Olympique Lyonnais",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Live",
+        "is_hot": false,
+        "slug": "troyes-vs-olympique-lyonnais",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 06, 2026, 08:00:00 PM",
+          "end_time_bst": "Dec 06, 2026, 10:20:00 PM",
+          "raw_start_utc": "2026/12/06 14:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Troyes",
+            "flag": "https://img.sofascore.com/api/v1/team/1652/image"
+          },
+          "team_b": {
+            "name": "Olympique Lyonnais",
+            "flag": "https://img.sofascore.com/api/v1/team/1649/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/1652/image",
+        "channels": [
+          {
+            "channel_name": "LIGUE1+ - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd",
+            "headers": {},
+            "drm_key": "7dd0e534ce517ad281bfa15319c3a6ac:1506e8621c17bfec3948abd4272daec2"
+          },
+          {
+            "channel_name": "beIN SPORTS - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "headers": {
+              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+            },
+            "drm_key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+          },
+          {
+            "channel_name": "beIN SPANISH - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
+            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "headers": {
+              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+            },
+            "drm_key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
+          },
+          {
+            "channel_name": "LOW SERVER ",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.55/hls/diiiAAAQQQ.m3u8",
+            "raw_link": "http://193.47.62.55/hls/diiiAAAQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
+          }
+        ],
+        "total_channels": 4
       },
       {
         "title": "Burnley vs Preston North End",
@@ -1205,132 +1411,6 @@
         "total_channels": 2
       },
       {
-        "title": "Everton vs Fulham",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "everton-vs-fulham",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 06, 2026, 08:00:00 PM",
-          "end_time_bst": "Dec 06, 2026, 10:20:00 PM",
-          "raw_start_utc": "2026/12/06 14:00:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Everton",
-            "flag": "https://img.sofascore.com/api/v1/team/48/image"
-          },
-          "team_b": {
-            "name": "Fulham",
-            "flag": "https://img.sofascore.com/api/v1/team/43/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/48/image",
-        "channels": [
-          {
-            "channel_name": "LOW SERVER ",
-            "stream_type": "HLS",
-            "url": "http://193.47.62.41/hls/MPMPMP.m3u8",
-            "raw_link": "http://193.47.62.41/hls/MPMPMP.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-              "Referer": "http://www.fawanews.sc/",
-              "Origin": "http://www.fawanews.sc"
-            },
-            "drm_key": null
-          }
-        ],
-        "total_channels": 1
-      },
-      {
-        "title": "Newcastle United vs Sunderland",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "newcastle-united-vs-sunderland",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 06, 2026, 08:00:00 PM",
-          "end_time_bst": "Dec 06, 2026, 10:20:00 PM",
-          "raw_start_utc": "2026/12/06 14:00:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Newcastle United",
-            "flag": "https://img.sofascore.com/api/v1/team/39/image"
-          },
-          "team_b": {
-            "name": "Sunderland",
-            "flag": "https://img.sofascore.com/api/v1/team/41/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/39/image",
-        "channels": [
-          {
-            "channel_name": "CRICFy LIVE",
-            "stream_type": "HLS",
-            "url": "https://chatgpt.hereisman.net/playlist/61962/load-playlist-multi?",
-            "raw_link": "https://chatgpt.hereisman.net/playlist/61962/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-            "headers": {
-              "Referer": "https://gooz.aapmains.net"
-            },
-            "drm_key": null
-          },
-          {
-            "channel_name": "LOW SERVER ",
-            "stream_type": "HLS",
-            "url": "http://193.47.62.44/hls/MPMPMPA.m3u8",
-            "raw_link": "http://193.47.62.44/hls/MPMPMPA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-            "headers": {
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-              "Referer": "http://www.fawanews.sc/",
-              "Origin": "http://www.fawanews.sc"
-            },
-            "drm_key": null
-          }
-        ],
-        "total_channels": 2
-      },
-      {
-        "title": "Lazio vs Atalanta",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "lazio-vs-atalanta",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 06, 2026, 08:00:00 PM",
-          "end_time_bst": "Dec 06, 2026, 10:20:00 PM",
-          "raw_start_utc": "2026/12/06 14:00:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Lazio",
-            "flag": "https://img.sofascore.com/api/v1/team/2699/image"
-          },
-          "team_b": {
-            "name": "Atalanta",
-            "flag": "https://img.sofascore.com/api/v1/team/2686/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/2699/image",
-        "channels": [
-          {
-            "channel_name": "SPORT 1 CZ - AQ",
-            "stream_type": "DASH",
-            "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-            "raw_link": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-            "headers": {},
-            "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-          }
-        ],
-        "total_channels": 1
-      },
-      {
         "title": "Juventus vs Udinese",
         "sport": "Football",
         "sub_category": "Football",
@@ -1634,62 +1714,6 @@
           }
         ],
         "total_channels": 4
-      },
-      {
-        "title": "Troyes vs Olympique Lyonnais",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "troyes-vs-olympique-lyonnais",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 06, 2026, 08:00:00 PM",
-          "end_time_bst": "Dec 06, 2026, 10:20:00 PM",
-          "raw_start_utc": "2026/12/06 14:00:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Troyes",
-            "flag": "https://img.sofascore.com/api/v1/team/1652/image"
-          },
-          "team_b": {
-            "name": "Olympique Lyonnais",
-            "flag": "https://img.sofascore.com/api/v1/team/1649/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/1652/image",
-        "channels": [
-          {
-            "channel_name": "LIGUE1+ - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd",
-            "headers": {},
-            "drm_key": "7dd0e534ce517ad281bfa15319c3a6ac:1506e8621c17bfec3948abd4272daec2"
-          },
-          {
-            "channel_name": "beIN SPORTS - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "headers": {
-              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-            },
-            "drm_key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
-          },
-          {
-            "channel_name": "beIN SPANISH - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
-            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "headers": {
-              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-            },
-            "drm_key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
-          }
-        ],
-        "total_channels": 3
       },
       {
         "title": "Stade Rennais vs Stade Brestois",
