@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-06T12:48:12.188928+00:00",
-  "event_count": 59,
+  "last_updated": "2026-12-06T13:19:29.160060+00:00",
+  "event_count": 58,
   "events": {
     "events": [
       {
@@ -28,16 +28,6 @@
         },
         "logo": "nulln",
         "channels": [
-          {
-            "channel_name": "TSN SPORTS - AQ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-            "headers": {
-              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-            },
-            "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-          },
           {
             "channel_name": "FANCODE - AQ",
             "stream_type": "DASH",
@@ -95,6 +85,16 @@
               "Origin": "http://www.fawanews.sc"
             },
             "drm_key": null
+          },
+          {
+            "channel_name": "TSN SPORTS - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+            "headers": {
+              "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+            },
+            "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
           },
           {
             "channel_name": "SKY F1 - ITALY",
@@ -443,6 +443,14 @@
         "logo": "https://img.sofascore.com/api/v1/team/2820/image",
         "channels": [
           {
+            "channel_name": "DAZN SPORTS - AQ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jbq6jzimcp/out/v1/7e40febf62444a6a8d1b17d7bf689cfb/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jbq6jzimcp/out/v1/7e40febf62444a6a8d1b17d7bf689cfb/cenc.mpd",
+            "headers": {},
+            "drm_key": "a85c60dc32f9bf4129016df38f3d68e2:4709421f416676a6b057da53404a5545"
+          },
+          {
             "channel_name": "PREMIER SPORTS - AQ",
             "stream_type": "DASH",
             "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
@@ -499,7 +507,7 @@
             "drm_key": null
           }
         ],
-        "total_channels": 6
+        "total_channels": 7
       },
       {
         "title": "Burnley vs Preston North End",
@@ -694,41 +702,77 @@
         "total_channels": 2
       },
       {
-        "title": "SC Heerenveen vs SC Cambuur",
+        "title": "Go Ahead Eagles vs FC Twente",
         "sport": "Football",
         "sub_category": "Football",
         "status": "Live",
         "is_hot": false,
-        "slug": "sc-heerenveen-vs-sc-cambuur",
+        "slug": "go-ahead-eagles-vs-fc-twente",
         "schedule": {
           "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 06, 2026, 05:15:00 PM",
-          "end_time_bst": "Dec 06, 2026, 07:35:00 PM",
-          "raw_start_utc": "2026/12/06 11:15:00 +0000"
+          "start_time_bst": "Dec 06, 2026, 07:30:00 PM",
+          "end_time_bst": "Dec 06, 2026, 09:50:00 PM",
+          "raw_start_utc": "2026/12/06 13:30:00 +0000"
         },
         "teams": {
           "team_a": {
-            "name": "SC Heerenveen",
-            "flag": "https://img.sofascore.com/api/v1/team/2964/image"
+            "name": "Go Ahead Eagles",
+            "flag": "https://img.sofascore.com/api/v1/team/2979/image"
           },
           "team_b": {
-            "name": "SC Cambuur",
-            "flag": "https://img.sofascore.com/api/v1/team/2970/image"
+            "name": "FC Twente",
+            "flag": "https://img.sofascore.com/api/v1/team/2955/image"
           }
         },
-        "logo": "https://img.sofascore.com/api/v1/team/2964/image",
+        "logo": "https://img.sofascore.com/api/v1/team/2979/image",
         "channels": [
           {
-            "channel_name": "LOW SERVER",
+            "channel_name": "LOW SERVER ",
             "stream_type": "HLS",
-            "url": "http://193.47.62.50/hls/FTTTTA.m3u8",
-            "raw_link": "http://193.47.62.50/hls/FTTTTA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "url": "http://193.47.62.55/hls/K444AAAQQQQ.m3u8",
+            "raw_link": "http://193.47.62.55/hls/K444AAAQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
             "headers": {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
               "Referer": "http://www.fawanews.sc/",
               "Origin": "http://www.fawanews.sc"
             },
             "drm_key": null
+          }
+        ],
+        "total_channels": 1
+      },
+      {
+        "title": "AFC Ajax vs FC Utrecht",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Live",
+        "is_hot": false,
+        "slug": "afc-ajax-vs-fc-utrecht",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 06, 2026, 07:30:00 PM",
+          "end_time_bst": "Dec 06, 2026, 09:50:00 PM",
+          "raw_start_utc": "2026/12/06 13:30:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "AFC Ajax",
+            "flag": "https://img.sofascore.com/api/v1/team/2953/image"
+          },
+          "team_b": {
+            "name": "FC Utrecht",
+            "flag": "https://img.sofascore.com/api/v1/team/2948/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/2953/image",
+        "channels": [
+          {
+            "channel_name": "SportDigital Fussball ",
+            "stream_type": "DASH",
+            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+            "headers": {},
+            "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
           }
         ],
         "total_channels": 1
@@ -818,6 +862,46 @@
           }
         ],
         "total_channels": 2
+      },
+      {
+        "title": "Genclerbirligi vs Eyupspor",
+        "sport": "Football",
+        "sub_category": "Football",
+        "status": "Live",
+        "is_hot": false,
+        "slug": "genclerbirligi-vs-eyupspor",
+        "schedule": {
+          "timezone": "BST (UTC+6)",
+          "start_time_bst": "Dec 06, 2026, 07:00:00 PM",
+          "end_time_bst": "Dec 06, 2026, 09:20:00 PM",
+          "raw_start_utc": "2026/12/06 13:00:00 +0000"
+        },
+        "teams": {
+          "team_a": {
+            "name": "Gençlerbirliği",
+            "flag": "https://img.sofascore.com/api/v1/team/7802/image"
+          },
+          "team_b": {
+            "name": "Eyüpspor",
+            "flag": "https://img.sofascore.com/api/v1/team/7040/image"
+          }
+        },
+        "logo": "https://img.sofascore.com/api/v1/team/7802/image",
+        "channels": [
+          {
+            "channel_name": "LOW SERVER ",
+            "stream_type": "HLS",
+            "url": "http://193.47.62.55/hls/H666QQQQQA.m3u8",
+            "raw_link": "http://193.47.62.55/hls/H666QQQQQA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            },
+            "drm_key": null
+          }
+        ],
+        "total_channels": 1
       },
       {
         "title": "Smack Down",
@@ -1854,69 +1938,6 @@
         "total_channels": 3
       },
       {
-        "title": "Go Ahead Eagles vs FC Twente",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "go-ahead-eagles-vs-fc-twente",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 06, 2026, 07:30:00 PM",
-          "end_time_bst": "Dec 06, 2026, 09:50:00 PM",
-          "raw_start_utc": "2026/12/06 13:30:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Go Ahead Eagles",
-            "flag": "https://img.sofascore.com/api/v1/team/2979/image"
-          },
-          "team_b": {
-            "name": "FC Twente",
-            "flag": "https://img.sofascore.com/api/v1/team/2955/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/2979/image",
-        "channels": [],
-        "total_channels": 0
-      },
-      {
-        "title": "AFC Ajax vs FC Utrecht",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "afc-ajax-vs-fc-utrecht",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 06, 2026, 07:30:00 PM",
-          "end_time_bst": "Dec 06, 2026, 09:50:00 PM",
-          "raw_start_utc": "2026/12/06 13:30:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "AFC Ajax",
-            "flag": "https://img.sofascore.com/api/v1/team/2953/image"
-          },
-          "team_b": {
-            "name": "FC Utrecht",
-            "flag": "https://img.sofascore.com/api/v1/team/2948/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/2953/image",
-        "channels": [
-          {
-            "channel_name": "SportDigital Fussball ",
-            "stream_type": "DASH",
-            "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-            "raw_link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-            "headers": {},
-            "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-          }
-        ],
-        "total_channels": 1
-      },
-      {
         "title": "ADO Den Haag vs Excelsior",
         "sport": "Football",
         "sub_category": "Football",
@@ -2194,33 +2215,6 @@
           }
         ],
         "total_channels": 1
-      },
-      {
-        "title": "Genclerbirligi vs Eyupspor",
-        "sport": "Football",
-        "sub_category": "Football",
-        "status": "Upcoming",
-        "is_hot": false,
-        "slug": "genclerbirligi-vs-eyupspor",
-        "schedule": {
-          "timezone": "BST (UTC+6)",
-          "start_time_bst": "Dec 06, 2026, 07:00:00 PM",
-          "end_time_bst": "Dec 06, 2026, 09:20:00 PM",
-          "raw_start_utc": "2026/12/06 13:00:00 +0000"
-        },
-        "teams": {
-          "team_a": {
-            "name": "Gençlerbirliği",
-            "flag": "https://img.sofascore.com/api/v1/team/7802/image"
-          },
-          "team_b": {
-            "name": "Eyüpspor",
-            "flag": "https://img.sofascore.com/api/v1/team/7040/image"
-          }
-        },
-        "logo": "https://img.sofascore.com/api/v1/team/7802/image",
-        "channels": [],
-        "total_channels": 0
       },
       {
         "title": "Trabzonspor vs Corum FK",
